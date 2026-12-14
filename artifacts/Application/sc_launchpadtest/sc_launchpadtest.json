@@ -1,0 +1,1730 @@
+{
+	"id": "a93b6f61-c5f7-f111-b19d-6045bddfd01e",
+	"createdAt": "2026-12-14T13:50:55.046Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"objects": [
+		{
+			"fieldNo": "f5d56d45-2f9c-4d4a-acaf-83c74716835d",
+			"fieldName": "App",
+			"fieldParent": 0,
+			"fieldType": "sap.m.App",
+			"script": "",
+			"request": [],
+			"response": [],
+			"attributes": [],
+			"data": [
+				{
+					"fieldNo": "0158402b-40ef-4c4c-9e2c-caba4aa11724",
+					"fieldName": "pageLp",
+					"fieldParent": "f5d56d45-2f9c-4d4a-acaf-83c74716835d",
+					"fieldType": "sap.m.Page",
+					"script": "",
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "showHeader",
+							"grouping": "Properties",
+							"value": "true",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "styleClass",
+							"grouping": "Properties",
+							"value": "sc2-page",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "backgroundDesign",
+							"grouping": "Properties",
+							"value": "List",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+							"fieldName": "hdr",
+							"fieldParent": "0158402b-40ef-4c4c-9e2c-caba4aa11724",
+							"fieldType": "sap.tnt.ToolHeader",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "sc2-hdr",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "7ae284ed-5830-489e-991b-0022fae5ba20",
+									"fieldName": "imgLogo",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.Image",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "src",
+											"grouping": "Properties",
+											"value": "/media/root/coats/coats-logo.svg",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "height",
+											"grouping": "Properties",
+											"value": "38px",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "width",
+											"grouping": "Properties",
+											"value": "38px",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "alt",
+											"grouping": "Properties",
+											"value": "Coats",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-logo",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "52e2cd09-a2b8-4a2b-822d-4d32ce60e9c0",
+									"fieldName": "titBrand",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.Title",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "ShopCoats",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-brand",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "514242b9-da8e-4c73-83e4-eb4cf044582a",
+									"fieldName": "sp1",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.ToolbarSpacer",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [],
+									"data": []
+								},
+								{
+									"fieldNo": "0d083446-ca26-43e3-a4bb-e50f5963df5f",
+									"fieldName": "lblEnv",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.tnt.InfoLabel",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "DEV ENVIRONMENT",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "icon",
+											"grouping": "Properties",
+											"value": "sap-icon://circle-task-2",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "displayOnly",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-env sc2-env-dev",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "5b130fb9-755d-4d4c-aee9-16730080978d",
+									"fieldName": "sp2",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.ToolbarSpacer",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [],
+									"data": []
+								},
+								{
+									"fieldNo": "5e3b2521-d749-453f-ae6c-e30749ec6ace",
+									"fieldName": "btnHelp",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.Button",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "icon",
+											"grouping": "Properties",
+											"value": "sap-icon://sys-help",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "tooltip",
+											"grouping": "Properties",
+											"value": "Help",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "type",
+											"grouping": "Properties",
+											"value": "Transparent",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-round",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "5c31e668-91b4-46dd-ade8-cc76c9ef25c4",
+									"fieldName": "btnBell",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.Button",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "icon",
+											"grouping": "Properties",
+											"value": "sap-icon://bell",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "tooltip",
+											"grouping": "Properties",
+											"value": "Notifications",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "type",
+											"grouping": "Properties",
+											"value": "Transparent",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-round",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "3fc9fab8-a8d4-4522-8e88-f505753bd11d",
+									"fieldName": "vbWho",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.VBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-who",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "alignItems",
+											"grouping": "Properties",
+											"value": "End",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "57b203aa-6933-4685-9642-697051513df9",
+											"fieldName": "txtWho",
+											"fieldParent": "3fc9fab8-a8d4-4522-8e88-f505753bd11d",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Novita Sari",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-who-n",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "595d13b6-ba85-45d4-ac69-f66c1178fecb",
+											"fieldName": "txtRole",
+											"fieldParent": "3fc9fab8-a8d4-4522-8e88-f505753bd11d",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Coats · 3 roles",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-who-r",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								},
+								{
+									"fieldNo": "783c746e-a67f-43ef-96b3-1958d41cb4c3",
+									"fieldName": "avMe",
+									"fieldParent": "27a7c5b1-804c-4130-96d5-86bf9e91be9d",
+									"fieldType": "sap.m.Avatar",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "initials",
+											"grouping": "Properties",
+											"value": "NS",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "displaySize",
+											"grouping": "Properties",
+											"value": "S",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "backgroundColor",
+											"grouping": "Properties",
+											"value": "Accent6",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-av",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								}
+							]
+						},
+						{
+							"fieldNo": "da96a741-170e-4678-83dc-5c8fc56343fc",
+							"fieldName": "vbHero",
+							"fieldParent": "0158402b-40ef-4c4c-9e2c-caba4aa11724",
+							"fieldType": "sap.m.VBox",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "sc2-hero",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "bb10a50b-44a3-493e-b6a4-1032bc67804a",
+									"fieldName": "txtEyebrow",
+									"fieldParent": "da96a741-170e-4678-83dc-5c8fc56343fc",
+									"fieldType": "sap.m.Text",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "ShopCoats 2.0",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-eyebrow",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "c5990176-6944-49f6-9c2e-46635355548e",
+									"fieldName": "titHello",
+									"fieldParent": "da96a741-170e-4678-83dc-5c8fc56343fc",
+									"fieldType": "sap.m.Title",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Good morning, Novita",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "level",
+											"grouping": "Properties",
+											"value": "H1",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "titleStyle",
+											"grouping": "Properties",
+											"value": "H1",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "wrapping",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-hello",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "a5ed483f-f94d-4348-92a3-17150359bd2c",
+									"fieldName": "txtHelloSub",
+									"fieldParent": "da96a741-170e-4678-83dc-5c8fc56343fc",
+									"fieldType": "sap.m.Text",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Order threads, structural components and OrthoLite with Coats: from your file to SAP, and every step after it.",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-sub",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								}
+							]
+						},
+						{
+							"fieldNo": "d6d08214-a975-4cd9-976a-58c2f2ad92d2",
+							"fieldName": "hbTiles",
+							"fieldParent": "0158402b-40ef-4c4c-9e2c-caba4aa11724",
+							"fieldType": "sap.m.HBox",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "sc2-tiles",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "wrap",
+									"grouping": "Properties",
+									"value": "Wrap",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "fe0bd537-5d0f-4fc2-ab8c-dcc8f8812abc",
+									"fieldName": "vbTile_cust",
+									"fieldParent": "d6d08214-a975-4cd9-976a-58c2f2ad92d2",
+									"fieldType": "sap.m.VBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-tile sc2-tile-cust",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "justifyContent",
+											"grouping": "Properties",
+											"value": "End",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "20742480-8986-4293-b409-168534607bcb",
+											"fieldName": "txtTileRole_cust",
+											"fieldParent": "fe0bd537-5d0f-4fc2-ab8c-dcc8f8812abc",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Customer",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-role",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "6a5aa773-e6f9-456e-b42b-83808433d996",
+											"fieldName": "titTile_cust",
+											"fieldParent": "fe0bd537-5d0f-4fc2-ab8c-dcc8f8812abc",
+											"fieldType": "sap.m.Title",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Order with Coats",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "level",
+													"grouping": "Properties",
+													"value": "H2",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "wrapping",
+													"grouping": "Properties",
+													"value": "true",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-title",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "098c4350-8b6f-4823-b5aa-407eba56d502",
+											"fieldName": "hbTileFoot_cust",
+											"fieldParent": "fe0bd537-5d0f-4fc2-ab8c-dcc8f8812abc",
+											"fieldType": "sap.m.HBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "alignItems",
+													"grouping": "Properties",
+													"value": "End",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "justifyContent",
+													"grouping": "Properties",
+													"value": "SpaceBetween",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-foot",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "de979cbd-34ad-46ad-8ecd-c62343de0c36",
+													"fieldName": "txtTile_cust",
+													"fieldParent": "098c4350-8b6f-4823-b5aa-407eba56d502",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Upload a file or enter an order, check it, send it, then follow every request.",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-tile-desc",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "4dddcc10-353d-4b43-a686-bd337467003f",
+													"fieldName": "btnTile_cust",
+													"fieldParent": "098c4350-8b6f-4823-b5aa-407eba56d502",
+													"fieldType": "sap.m.Button",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "icon",
+															"grouping": "Properties",
+															"value": "sap-icon://arrow-right",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "tooltip",
+															"grouping": "Properties",
+															"value": "Open Order with Coats",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-go",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								},
+								{
+									"fieldNo": "782fdaf7-737e-4926-91a3-8426d855686e",
+									"fieldName": "vbTile_cs",
+									"fieldParent": "d6d08214-a975-4cd9-976a-58c2f2ad92d2",
+									"fieldType": "sap.m.VBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-tile sc2-tile-cs",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "justifyContent",
+											"grouping": "Properties",
+											"value": "End",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "fabae55c-7c26-4535-bbbe-2ad8249a5e55",
+											"fieldName": "txtTileRole_cs",
+											"fieldParent": "782fdaf7-737e-4926-91a3-8426d855686e",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Coats Customer Service",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-role",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "257f31c6-2486-4d62-9cf9-d5ea8158ae94",
+											"fieldName": "titTile_cs",
+											"fieldParent": "782fdaf7-737e-4926-91a3-8426d855686e",
+											"fieldType": "sap.m.Title",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Serve your customers",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "level",
+													"grouping": "Properties",
+													"value": "H2",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "wrapping",
+													"grouping": "Properties",
+													"value": "true",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-title",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "0abf4df6-fdd5-44b1-ae23-c38caae58e9f",
+											"fieldName": "hbTileFoot_cs",
+											"fieldParent": "782fdaf7-737e-4926-91a3-8426d855686e",
+											"fieldType": "sap.m.HBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "alignItems",
+													"grouping": "Properties",
+													"value": "End",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "justifyContent",
+													"grouping": "Properties",
+													"value": "SpaceBetween",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-foot",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "928a04e1-97e0-4ff4-9499-c0e31d7f9d86",
+													"fieldName": "txtTile_cs",
+													"fieldParent": "0abf4df6-fdd5-44b1-ae23-c38caae58e9f",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Orders for your customers, and everything waiting for Coats in one work list.",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-tile-desc",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "0d363072-5b9c-4c1a-bbd2-2d0795df58a9",
+													"fieldName": "btnTile_cs",
+													"fieldParent": "0abf4df6-fdd5-44b1-ae23-c38caae58e9f",
+													"fieldType": "sap.m.Button",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "icon",
+															"grouping": "Properties",
+															"value": "sap-icon://arrow-right",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "tooltip",
+															"grouping": "Properties",
+															"value": "Open Serve your customers",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-go",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								},
+								{
+									"fieldNo": "f8bb73f6-1046-439c-9372-807770bb1a50",
+									"fieldName": "vbTile_adm",
+									"fieldParent": "d6d08214-a975-4cd9-976a-58c2f2ad92d2",
+									"fieldType": "sap.m.VBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-tile sc2-tile-adm",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "justifyContent",
+											"grouping": "Properties",
+											"value": "End",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "a15d103c-0667-4be4-aaa7-e3ffa15791e9",
+											"fieldName": "txtTileRole_adm",
+											"fieldParent": "f8bb73f6-1046-439c-9372-807770bb1a50",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Administration",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-role",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "94d09dae-bb8a-4e04-8417-1dc4516c6d6a",
+											"fieldName": "titTile_adm",
+											"fieldParent": "f8bb73f6-1046-439c-9372-807770bb1a50",
+											"fieldType": "sap.m.Title",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Run ShopCoats",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "level",
+													"grouping": "Properties",
+													"value": "H2",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "wrapping",
+													"grouping": "Properties",
+													"value": "true",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-title",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "00655c5c-8d2c-4fe2-9d43-389a19514032",
+											"fieldName": "hbTileFoot_adm",
+											"fieldParent": "f8bb73f6-1046-439c-9372-807770bb1a50",
+											"fieldType": "sap.m.HBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "alignItems",
+													"grouping": "Properties",
+													"value": "End",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "justifyContent",
+													"grouping": "Properties",
+													"value": "SpaceBetween",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-tile-foot",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "1f608da5-f85f-4e0a-91b7-c09b22a14f9a",
+													"fieldName": "txtTile_adm",
+													"fieldParent": "00655c5c-8d2c-4fe2-9d43-389a19514032",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Users, customers, sales orgs, product line rules and announcements.",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-tile-desc",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "05e7c6a7-4e65-496b-976b-dbff67bc96dd",
+													"fieldName": "btnTile_adm",
+													"fieldParent": "00655c5c-8d2c-4fe2-9d43-389a19514032",
+													"fieldType": "sap.m.Button",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "icon",
+															"grouping": "Properties",
+															"value": "sap-icon://arrow-right",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "tooltip",
+															"grouping": "Properties",
+															"value": "Open Run ShopCoats",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-go",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"fieldNo": "7a611893-b573-48b4-be58-c2bd83f6b537",
+							"fieldName": "hbAnnHead",
+							"fieldParent": "0158402b-40ef-4c4c-9e2c-caba4aa11724",
+							"fieldType": "sap.m.HBox",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "justifyContent",
+									"grouping": "Properties",
+									"value": "SpaceBetween",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "alignItems",
+									"grouping": "Properties",
+									"value": "Center",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "sc2-annhead",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "9466759a-5e12-4724-b8d1-cf14ee0dd3d9",
+									"fieldName": "titAnn",
+									"fieldParent": "7a611893-b573-48b4-be58-c2bd83f6b537",
+									"fieldType": "sap.m.Title",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Announcements",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "level",
+											"grouping": "Properties",
+											"value": "H2",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								},
+								{
+									"fieldNo": "d3725369-1d45-4f6f-b00d-c924a23a8a98",
+									"fieldName": "lnkAnnAll",
+									"fieldParent": "7a611893-b573-48b4-be58-c2bd83f6b537",
+									"fieldType": "sap.m.Link",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "See all",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": []
+								}
+							]
+						},
+						{
+							"fieldNo": "6725b082-ec66-4dd6-addf-f87bf73b5d06",
+							"fieldName": "hbAnns",
+							"fieldParent": "0158402b-40ef-4c4c-9e2c-caba4aa11724",
+							"fieldType": "sap.m.HBox",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "sc2-anns",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "wrap",
+									"grouping": "Properties",
+									"value": "Wrap",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "92c9ec86-3055-45e1-b78d-42c0fb9404c3",
+									"fieldName": "hbAnn0",
+									"fieldParent": "6725b082-ec66-4dd6-addf-f87bf73b5d06",
+									"fieldType": "sap.m.HBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-ann",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "a8c0ac48-a87e-4084-973b-6d054e68d460",
+											"fieldName": "vbAnnImg0",
+											"fieldParent": "92c9ec86-3055-45e1-b78d-42c0fb9404c3",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-ann-img sc2-img-th",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "ac19d8c2-d2a2-4500-bf85-644f9515b696",
+											"fieldName": "vbAnnTx0",
+											"fieldParent": "92c9ec86-3055-45e1-b78d-42c0fb9404c3",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-ann-tx",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "83fd149b-31a1-4458-bf8b-cf8a93d0d143",
+													"fieldName": "txtAnnMeta0",
+													"fieldParent": "ac19d8c2-d2a2-4500-bf85-644f9515b696",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Pinned · 2 Dec",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-meta",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "accd3304-e739-4b2b-90b5-2b4d931a7f28",
+													"fieldName": "titAnn0",
+													"fieldParent": "ac19d8c2-d2a2-4500-bf85-644f9515b696",
+													"fieldType": "sap.m.Title",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Chinese New Year: last order date",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "level",
+															"grouping": "Properties",
+															"value": "H3",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "wrapping",
+															"grouping": "Properties",
+															"value": "true",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-title",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "811f9509-a714-485d-90fa-ea5165c00b00",
+													"fieldName": "txtAnnBody0",
+													"fieldParent": "ac19d8c2-d2a2-4500-bf85-644f9515b696",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Orders for February dispatch from Indonesia must reach SAP by 15 January.",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-body",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								},
+								{
+									"fieldNo": "d315424b-bb1c-4a4e-80e6-bf383f24375c",
+									"fieldName": "hbAnn1",
+									"fieldParent": "6725b082-ec66-4dd6-addf-f87bf73b5d06",
+									"fieldType": "sap.m.HBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-ann",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "80203d3b-daa7-4998-8d2a-cdca7111c73e",
+											"fieldName": "vbAnnImg1",
+											"fieldParent": "d315424b-bb1c-4a4e-80e6-bf383f24375c",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-ann-img sc2-img-ol",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "05bd4cbb-9ce5-41b5-8515-86dfde6b1ab6",
+											"fieldName": "vbAnnTx1",
+											"fieldParent": "d315424b-bb1c-4a4e-80e6-bf383f24375c",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-ann-tx",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "6275363e-d953-4f71-88bd-92d29ee4d7d3",
+													"fieldName": "txtAnnMeta1",
+													"fieldParent": "05bd4cbb-9ce5-41b5-8515-86dfde6b1ab6",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "28 Nov",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-meta",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "9eb8668d-972c-4446-9e30-8b9b8c055dac",
+													"fieldName": "titAnn1",
+													"fieldParent": "05bd4cbb-9ce5-41b5-8515-86dfde6b1ab6",
+													"fieldType": "sap.m.Title",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "OrthoLite insoles now in ShopCoats",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "level",
+															"grouping": "Properties",
+															"value": "H3",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "wrapping",
+															"grouping": "Properties",
+															"value": "true",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-title",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "b269cfe9-1c2a-49af-adf9-f971700e00b2",
+													"fieldName": "txtAnnBody1",
+													"fieldParent": "05bd4cbb-9ce5-41b5-8515-86dfde6b1ab6",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Order die-cut and molded insoles by size with the Coats OrthoLite template.",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-body",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								},
+								{
+									"fieldNo": "42bcf514-f076-4fa0-8ce6-11a7410ea333",
+									"fieldName": "hbAnn2",
+									"fieldParent": "6725b082-ec66-4dd6-addf-f87bf73b5d06",
+									"fieldType": "sap.m.HBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2-ann",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "e0ef2c51-b53b-4ca3-a2cf-476db292a460",
+											"fieldName": "vbAnnImg2",
+											"fieldParent": "42bcf514-f076-4fa0-8ce6-11a7410ea333",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-ann-img sc2-img-br",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "0a348c01-bb3d-432f-90f2-46ed71ebe735",
+											"fieldName": "vbAnnTx2",
+											"fieldParent": "42bcf514-f076-4fa0-8ce6-11a7410ea333",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2-ann-tx",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "20036ae8-cb45-456b-801b-8214dfa96937",
+													"fieldName": "txtAnnMeta2",
+													"fieldParent": "0a348c01-bb3d-432f-90f2-46ed71ebe735",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "25 Nov",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-meta",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "4ab58fd2-6991-41c6-af28-242d3935b562",
+													"fieldName": "titAnn2",
+													"fieldParent": "0a348c01-bb3d-432f-90f2-46ed71ebe735",
+													"fieldType": "sap.m.Title",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Planned maintenance, Sunday 13 Dec",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "level",
+															"grouping": "Properties",
+															"value": "H3",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "wrapping",
+															"grouping": "Properties",
+															"value": "true",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-title",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "cc6d90f1-629d-4301-98c7-176fa9692a5d",
+													"fieldName": "txtAnnBody2",
+													"fieldParent": "0a348c01-bb3d-432f-90f2-46ed71ebe735",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "ShopCoats is unavailable from 02:00 to 04:00 (GMT+7). Files sent then are read afterwards.",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2-ann-body",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"fieldNo": 99999,
+			"data": []
+		},
+		{
+			"fieldNo": 99998,
+			"data": []
+		}
+	],
+	"componentInterface": [],
+	"iaSettings": {
+		"denylist": [],
+		"allowlist": []
+	},
+	"ver": "26.12.14.1350",
+	"application": "sc_launchpadtest",
+	"title": "SC2.0 launchpad test",
+	"description": "Feasibility test of the SC2.0 design launchpad on OpenUI5 1.148.3",
+	"enableFileStorage": false,
+	"enableManifest": false,
+	"enableStylesheet": true,
+	"enableObfuscate": false,
+	"onlyRunLaunchpad": false,
+	"disabled": false,
+	"loadLaunchpadCode": null,
+	"loadApplicationCode": null,
+	"appType": "A",
+	"ui5_m": true,
+	"ui5_f": false,
+	"ui5_table": false,
+	"ui5_tnt": true,
+	"ui5_uxap": false,
+	"ui5_integration": false,
+	"ui5_chart": false,
+	"ui5_dxp_ui": false,
+	"ui5_theme": "sap_horizon",
+	"ui5_version": "1.148.3",
+	"ui5_language": null,
+	"ui5_url": "",
+	"cus_theme": "",
+	"css": "file:///css.css",
+	"compiledCss": "file:///compiledCss.css",
+	"header": "",
+	"manifest": "",
+	"globalScript": null,
+	"deleted": false,
+	"libHighchart": false,
+	"libHighmap": false,
+	"publicAccess": false,
+	"ui5_bootstrap": false,
+	"ui5_ionic": false,
+	"useV2AppHandler": false,
+	"compilerTarget": 3,
+	"tabWidth": null,
+	"printWidth": null,
+	"generateVersionOnActivation": false,
+	"disableIntelligence": false,
+	"activationHistoryCount": 0,
+	"package": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"apis": [],
+	"i18n": []
+}

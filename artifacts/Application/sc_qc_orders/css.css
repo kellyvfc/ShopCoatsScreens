@@ -1,0 +1,131 @@
+@font-face { font-family: "Coats Sans"; font-style: normal; font-weight: 300 800; font-display: swap; src: url(https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2"); }
+@font-face { font-family: "Coats Sans Semibold"; font-style: normal; font-weight: 600; font-display: swap; src: url(https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2"); }
+@font-face { font-family: "Coats Sans Bold"; font-style: normal; font-weight: 700; font-display: swap; src: url(https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2"); }
+
+/* Values taken from SC2.0_Design_Screens.html (s05e): ink #10283B, muted #597180, line #D6E3E8, line-2 #E7EEF1, mist #EEF5F7 */
+html:root {
+  --coats-navy: #122237; --coats-blue: #005DA9; --coats-blue-dark: #004A87; --coats-cyan: #04B2E2; --coats-bg: #F4F7F9;
+  --sapFontFamily: "Coats Sans", "Noto Sans", Arial, sans-serif;
+  --sapFontLightFamily: "Coats Sans", "Noto Sans", Arial, sans-serif;
+  --sapFontSemiboldFamily: "Coats Sans Semibold", "Noto Sans", Arial, sans-serif;
+  --sapFontSemiboldDuplexFamily: "Coats Sans Semibold", "Noto Sans", Arial, sans-serif;
+  --sapFontBoldFamily: "Coats Sans Bold", "Noto Sans", Arial, sans-serif;
+  --sapFontHeaderFamily: "Coats Sans Bold", "Noto Sans", Arial, sans-serif;
+  --sapButton_Emphasized_FontFamily: "Coats Sans Bold", "Noto Sans", Arial, sans-serif;
+  --sapButton_BorderCornerRadius: 999px; --sapField_BorderCornerRadius: 9px; --sapElement_BorderCornerRadius: 16px;
+  --sapBackgroundColor: #f4f7f9; --sapBrandColor: #005da9; --sapHighlightColor: #005da9; --sapSelectedColor: #005da9; --sapTextColor: #10283B; --sapTitleColor: #122237;
+  --sapButton_BorderColor: #D6E3E8; --sapButton_TextColor: #005da9; --sapButton_IconColor: #005da9;
+  --sapButton_Emphasized_Background: #005da9; --sapButton_Emphasized_BorderColor: #005da9; --sapButton_Emphasized_Hover_Background: #004a87; --sapButton_Emphasized_Hover_BorderColor: #004a87;
+  --sapContent_FocusColor: #122237; --sapContent_IconColor: #122237; --sapContent_LabelColor: #597180;
+  --sapField_BorderColor: #B9CCD6; --sapField_Hover_BorderColor: #005da9; --sapField_Focus_BorderColor: #005da9; --sapField_TextColor: #10283B; --sapField_PlaceholderTextColor: #597180;
+  --sapLinkColor: #005da9;
+  --sapList_BorderColor: #E7EEF1; --sapList_HeaderBorderColor: #D6E3E8; --sapList_HeaderBackground: #fff; --sapList_HeaderTextColor: #597180; --sapList_TextColor: #10283B; --sapList_SelectionBackgroundColor: #fff; --sapList_Hover_SelectionBackground: #F7FAFB; --sapList_Hover_Background: #F7FAFB; --sapList_SelectionBorderColor: #E7EEF1;
+  --sapPageFooter_BorderColor: #D6E3E8; --sapShell_Background: #f4f7f9;
+}
+
+.sapMShellContent, .sapFDynamicPage, .sapFDynamicPageContentWrapper, .sapFDynamicPageContent { background: var(--coats-bg) !important; }
+.sapFDynamicPageContent { padding: 0 !important; }
+
+/* No collapse / pin controls (not in the design) */
+.sapFDynamicPageHeaderCollapseButton, .sapFDynamicPageHeaderPinButton, .sapFDynamicPageToggleHeaderIndicator, .sapFDynamicPageHeaderPinButtonContainer, .sapFDynamicPageHeaderCollapseButtonContainer { display: none !important; }
+.sapFDynamicPageHeaderWithContent, .sapFDynamicPageHeader { border-bottom: 0 !important; }
+.sapFDynamicPageTitleWrapper, .sapFDynamicPageTitle { border-bottom: 0 !important; }
+
+/* Photo band (design band h 84, padding 14px 24px) */
+.coatsBand.sapFDynamicPageTitle, .coatsBand .sapFDynamicPageTitleWrapper { background: linear-gradient(90deg, rgba(18,34,55,.94) 0%, rgba(18,34,55,.75) 55%, rgba(18,34,55,.45) 100%), url('/media/root/coats/coats-hero.webp') center 40% / cover no-repeat, #122237 !important; }
+.coatsBand.sapFDynamicPageTitle { padding: 14px 24px !important; box-shadow: none !important; cursor: default; }
+.coatsBand .sapMTitle, .coatsBand .sapMTitle span { color: #fff !important; font-size: 26px !important; font-family: var(--sapFontBoldFamily) !important; }
+.coatsEyebrow.sapMText { display: inline-flex !important; align-items: center; gap: .5rem; color: #CFE6F3 !important; text-transform: uppercase; letter-spacing: .12em; font-size: 11px !important; font-family: var(--sapFontBoldFamily) !important; margin-bottom: 4px; }
+.coatsEyebrow.sapMText::before { content: ""; width: 1.5rem; height: 2px; background: var(--coats-cyan); flex: none; }
+/* KPI pills (design .sumc .s) */
+.coatsGlass { height: 34px; display: inline-flex !important; align-items: center; box-sizing: border-box; padding: 0 13px !important; margin-left: 8px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22) !important; background: rgba(255,255,255,.1) !important; color: #fff !important; font-size: 13px !important; font-family: var(--sapFontSemiboldFamily); white-space: nowrap; }
+.coatsGlass strong { font-size: 15px; margin-right: 6px; font-family: var(--sapFontBoldFamily); color: #fff; }
+.coatsGlassOpen strong { color: #FFC9A3 !important; }
+/* Original file (design .seg.file) */
+.coatsBand .sapMBtn { height: 34px !important; padding: 0 !important; margin-left: 8px; }
+.coatsBand .sapMBtnInner { height: 34px !important; padding: 0 14px !important; border-radius: 999px !important; background: var(--coats-blue) !important; border-color: var(--coats-blue) !important; }
+.coatsBand .sapMBtnInner .sapMBtnContent { font-size: 12.5px !important; line-height: 32px !important; font-family: var(--sapFontBoldFamily) !important; color: #fff !important; }
+.coatsBand .sapMBtnInner .sapUiIcon { line-height: 32px !important; margin-right: 6px; color: #fff !important; }
+
+/* Filter row (design: padding 12px 24px, gap 12px, then 10px to the table) */
+.sapFDynamicPageHeader, .sapFDynamicPageHeaderContent { background: var(--coats-bg) !important; box-shadow: none !important; border: 0 !important; }
+.sapFDynamicPageHeader { padding: 12px 24px 0 !important; }
+.sapFDynamicPageHeaderContent { padding: 0 !important; }
+.sc2_qc_orders_flexHeader { gap: 12px; }
+.sc2_qc_orders_hboxFilters { gap: 12px; align-items: center; }
+.sc2_qc_orders_selInfo { color: #597180; font-size: 13px; }
+.sc2_qc_orders_selInfo strong { color: #10283B; }
+
+/* Segmented filter (design .seg.lt: padding 3px, items 28px) */
+.sapMSegB { width: auto !important; height: auto !important; background: #EEF5F7 !important; border: 1px solid #D6E3E8 !important; border-radius: 999px !important; padding: 3px !important; box-shadow: none !important; }
+.sapMSegB .sapMSegBBtn { width: auto !important; min-width: 0 !important; height: 28px !important; line-height: 28px !important; padding: 0 !important; margin: 0 !important; background: transparent !important; border: 0 !important; }
+.sapMSegB .sapMSegBBtn::before, .sapMSegB .sapMSegBBtn::after { display: none !important; }
+.sapMSegB .sapMSegBBtnInnerWrapper { background: transparent !important; border: 0 !important; }
+.sapMSegB .sapMSegBBtn .sapMSegBBtnInner { height: 28px !important; line-height: 28px !important; margin: 0 !important; padding: 0 12px !important; border: 0 !important; border-radius: 999px !important; background: transparent !important; color: #597180 !important; font-size: 12.5px !important; font-family: var(--sapFontBoldFamily) !important; white-space: nowrap; overflow: visible; }
+.sapMSegB .sapMSegBBtn.sapMSegBBtnSel .sapMSegBBtnInner { background: #fff !important; color: #122237 !important; box-shadow: 0 1px 3px rgba(0,0,0,.12) !important; }
+
+/* Search (design .fld .in: 34px inside, 1px #B9CCD6, radius 9px) */
+.sapMSF { height: 36px !important; padding: 0 !important; box-sizing: border-box; border: 1px solid #B9CCD6 !important; border-radius: 9px !important; background: #fff !important; box-shadow: none !important; overflow: hidden; }
+.sapMSF .sapMSFF, .sapMSF .sapMSFF::before, .sapMSF .sapMSFF::after { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+.sapMSF .sapMSFF, .sapMSF .sapMSFI { height: 34px !important; line-height: 34px !important; padding-top: 0 !important; padding-bottom: 0 !important; }
+.sapMSF .sapMSFI { font-size: 13.5px !important; color: #10283B !important; }
+.sapMSF .sapMSFB { height: 34px !important; line-height: 34px !important; color: #597180 !important; }
+
+/* Table card (design .card + .tbl: th 9px 12px, td 10px 12px) */
+.sc2_qc_orders_table { margin: 10px 24px 16px; width: auto !important; border-radius: 16px !important; overflow: hidden; background: #fff; border: 1px solid #D6E3E8 !important; box-shadow: 0 .5rem 1.5rem rgba(18,34,55,.05); }
+.sc2_qc_orders_table .sapMListTblHeaderCell { padding-top: 9px !important; padding-bottom: 9px !important; }
+.sc2_qc_orders_table .sapMListTblHeaderCell .sapMText, .sc2_qc_orders_table .sapMListTblHeaderCell .sapMLabel { text-transform: uppercase; letter-spacing: .07em; font-size: 11px !important; color: #597180 !important; font-family: var(--sapFontBoldFamily) !important; }
+.sc2_qc_orders_table .sapMLIB, .sc2_qc_orders_table .sapMListTblRow { height: auto !important; min-height: 0 !important; }
+.sc2_qc_orders_table .sapMListTblCell { padding-top: 6px !important; padding-bottom: 6px !important; vertical-align: middle !important; }
+.sc2_qc_orders_table .sapMLIB { background: #fff; }
+.sc2_qc_orders_table .coatsRowOpen, .sc2_qc_orders_table .coatsRowOpen > td { background: #FFFAF5 !important; }
+.sc2_qc_orders_table .sapMObjectIdentifierTitle, .sc2_qc_orders_table .sapMObjectIdentifierTitle .sapMText { color: #10283B !important; font-family: var(--sapFontBoldFamily) !important; font-variant-numeric: tabular-nums; }
+.sc2_qc_orders_table .sapMListTblCell .sapMText, .sc2_qc_orders_table .sapMObjectNumberText { font-size: 13px; }
+/* design .mono = tabular figures, weight 600 */
+.sc2_qc_orders_table .coatsMono.sapMText, .sc2_qc_orders_table .sapMObjectNumberText { font-family: var(--sapFontSemiboldFamily) !important; font-variant-numeric: tabular-nums; color: #10283B; }
+.sapMLIB .sapMLIBImgNav { display: none; }
+.sc2_qc_orders_arrow { color: #597180 !important; font-size: .75rem; }
+/* Checkboxes (design .cbx .box 20px, radius 6) */
+.sc2_qc_orders_table .sapMCbBg { border-radius: 6px !important; border: 1.5px solid #C9D6DD !important; background: #F3F6F8 !important; }
+.sc2_qc_orders_table .sapMCbBg.sapMCbMarkChecked { background: var(--coats-blue) !important; border-color: var(--coats-blue) !important; }
+.sc2_qc_orders_table .sapMCbBg.sapMCbMarkChecked::before, .sc2_qc_orders_table .sapMCbBg.sapMCbMarkChecked::after { color: #fff !important; }
+/* Inform Coats (design .btn.sm: 32px, padding 0 13px, 13px) */
+.sc2_qc_orders_table .sapMBtn { height: 32px !important; padding: 0 !important; vertical-align: middle; }
+.sc2_qc_orders_table .sapMBtnInner { height: 32px !important; padding: 0 13px !important; border-radius: 999px !important; }
+.sc2_qc_orders_table .sapMBtnInner .sapMBtnContent { font-size: 13px !important; line-height: 30px !important; font-family: var(--sapFontBoldFamily) !important; }
+/* Status tags (design .st) */
+.sc2_qc_orders_table .sapMObjStatus { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px !important; border-radius: 999px; white-space: nowrap; }
+.sc2_qc_orders_table .sapMObjStatus::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.sc2_qc_orders_table .sapMObjStatus .sapMObjStatusText { white-space: nowrap; font-size: 12px !important; font-family: var(--sapFontBoldFamily) !important; }
+.sc2_qc_orders_table .sapMObjStatusSuccess { background: #E2F1EE !important; }
+.sc2_qc_orders_table .sapMObjStatusSuccess, .sc2_qc_orders_table .sapMObjStatusSuccess .sapMObjStatusText { color: #0F5A50 !important; }
+.sc2_qc_orders_table .sapMObjStatusWarning { background: #FCEADC !important; }
+.sc2_qc_orders_table .sapMObjStatusWarning, .sc2_qc_orders_table .sapMObjStatusWarning .sapMObjStatusText { color: #8A3700 !important; }
+
+/* Footer (design .foot: 64px, padding 0 24px; .btn 40px, padding 0 18px, 14px) */
+.sapFDynamicPageFooter { padding: 0 !important; }
+.sapFDynamicPageActualFooterControl, .sc2_qc_orders_footerToolbar { background: #fff !important; border-radius: 0 !important; }
+.sc2_qc_orders_footerToolbar { height: 64px !important; padding: 0 24px !important; border-top: 1px solid #D6E3E8 !important; box-shadow: 0 -8px 24px rgba(18,34,55,.06) !important; }
+.sc2_qc_orders_footerToolbar .sapMText { color: #597180 !important; font-size: 13px; }
+.sc2_qc_orders_footerToolbar .sapMBtn { height: 40px !important; padding: 0 !important; }
+.sc2_qc_orders_footerToolbar .sapMBtnInner { height: 40px !important; padding: 0 18px !important; border-radius: 999px !important; }
+.sc2_qc_orders_footerToolbar .sapMBtnInner .sapMBtnContent { font-size: 14px !important; line-height: 38px !important; font-family: var(--sapFontBoldFamily) !important; }
+.sapUiIcon, .sapMBtnIcon { font-family: "SAP-icons" !important; }
+
+/* Phone (375): band stacks, KPIs wrap, buttons never hidden in overflow, order numbers on one line */
+@media (max-width: 600px) {
+  .coatsBand.sapFDynamicPageTitle { padding: 12px 16px !important; }
+  .coatsBand .sapFDynamicPageTitleMainInner { flex-direction: column !important; align-items: stretch !important; width: 100%; }
+  .coatsBand .sapFDynamicPageTitleMainHeading { width: 100% !important; max-width: 100% !important; }
+  .coatsBand .sapFDynamicPageTitleMainContent { display: none !important; }
+  .coatsBand .sapFDynamicPageTitleMainActions { width: 100% !important; max-width: 100% !important; flex: none !important; padding: 0 !important; margin-top: 10px; }
+  .coatsBand .sapFDynamicPageTitleActionsBar { width: 100% !important; height: auto !important; padding: 0 !important; justify-content: flex-start !important; flex-wrap: wrap !important; gap: 8px; }
+  .coatsBand .sapFDynamicPageTitleActionsBar > .sapMHBox { flex-wrap: wrap !important; gap: 6px; width: 100%; }
+  .coatsBand .sapFDynamicPageTitleActionsBar > * { margin: 0 !important; }
+  .coatsBand .sapMTitle, .coatsBand .sapMTitle span { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; font-size: 24px !important; line-height: 1.2 !important; }
+  .coatsEyebrow.sapMText { font-size: 11px !important; letter-spacing: .08em !important; }
+  .sc2_qc_orders_hboxFilters { flex-wrap: wrap; gap: 10px; }
+  .sc2_qc_orders_hboxFilters .sapMSF { width: 100% !important; }
+  .sc2_qc_orders_table .sapMObjectIdentifierTitle, .sc2_qc_orders_table .sapMObjectIdentifierTitle * { white-space: nowrap !important; }
+  .sc2_qc_orders_footerToolbar .sapMText { display: none !important; }
+}

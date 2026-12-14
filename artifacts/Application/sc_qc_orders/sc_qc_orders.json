@@ -1,0 +1,1626 @@
+{
+	"id": "a4bce72d-4248-4920-a7dc-1a4b564e7fd3",
+	"createdAt": "2026-12-14T14:07:56.976Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"objects": [
+		{
+			"fieldNo": "a1000000-0000-4000-8000-000000000001",
+			"fieldName": "App",
+			"fieldParent": 0,
+			"fieldType": "sap.m.App",
+			"script": "",
+			"request": [],
+			"response": [],
+			"attributes": [],
+			"data": [
+				{
+					"fieldNo": "58dcb001-0bbe-40a2-a415-1058db8647d4",
+					"fieldName": "pageMain",
+					"fieldParent": "a1000000-0000-4000-8000-000000000001",
+					"fieldType": "sap.f.DynamicPage",
+					"script": "",
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "showFooter",
+							"grouping": "Properties",
+							"value": "true",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "headerExpanded",
+							"grouping": "Properties",
+							"value": "true",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "toggleHeaderOnTitleClick",
+							"grouping": "Properties",
+							"value": "false",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "preserveHeaderStateOnScroll",
+							"grouping": "Properties",
+							"value": "true",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "styleClass",
+							"grouping": "Properties",
+							"value": "sc2_qc_orders_dynamicPage",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "d71d1132-5f8e-4f1f-9bf1-2c0683a17a46",
+							"fieldName": "aggTitle",
+							"fieldParent": "58dcb001-0bbe-40a2-a415-1058db8647d4",
+							"fieldType": "neptune.Aggregation",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "aggregation",
+									"grouping": "Aggregation",
+									"value": "title",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "1bb1ece3-3651-40ec-92cd-b1def12d5bc3",
+									"fieldName": "dynTitle",
+									"fieldParent": "d71d1132-5f8e-4f1f-9bf1-2c0683a17a46",
+									"fieldType": "sap.f.DynamicPageTitle",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "coatsBand",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "8e0168bf-468a-4a35-ab34-a3c4bbc26ed8",
+											"fieldName": "aggHeading",
+											"fieldParent": "1bb1ece3-3651-40ec-92cd-b1def12d5bc3",
+											"fieldType": "neptune.Aggregation",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "aggregation",
+													"grouping": "Aggregation",
+													"value": "heading",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "7fcd77d6-fe0d-425d-a12e-673c476345eb",
+													"fieldName": "vboxTitle",
+													"fieldParent": "8e0168bf-468a-4a35-ab34-a3c4bbc26ed8",
+													"fieldType": "sap.m.VBox",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [],
+													"data": [
+														{
+															"fieldNo": "6aa91962-e2fe-4f0b-9470-78ff24e5843c",
+															"fieldName": "txtEyebrow",
+															"fieldParent": "7fcd77d6-fe0d-425d-a12e-673c476345eb",
+															"fieldType": "sap.m.Text",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "text",
+																	"grouping": "Properties",
+																	"value": "Order check · Nikomas PO SP27 season.xlsx",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "styleClass",
+																	"grouping": "Properties",
+																	"value": "coatsEyebrow",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														},
+														{
+															"fieldNo": "d4a0df2c-dde1-4baf-a976-ad1e10719df9",
+															"fieldName": "txtMainTitle",
+															"fieldParent": "7fcd77d6-fe0d-425d-a12e-673c476345eb",
+															"fieldType": "sap.m.Title",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "text",
+																	"grouping": "Properties",
+																	"value": "All orders from your file",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "titleStyle",
+																	"grouping": "Properties",
+																	"value": "H2",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														}
+													]
+												}
+											]
+										},
+										{
+											"fieldNo": "61885a86-7006-4133-af0b-7cc420eb39fa",
+											"fieldName": "aggActions",
+											"fieldParent": "1bb1ece3-3651-40ec-92cd-b1def12d5bc3",
+											"fieldType": "neptune.Aggregation",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "aggregation",
+													"grouping": "Aggregation",
+													"value": "actions",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "7b4ac779-8c34-4f48-8ea5-e13c0517f571",
+													"fieldName": "hboxKPIs",
+													"fieldParent": "61885a86-7006-4133-af0b-7cc420eb39fa",
+													"fieldType": "sap.m.HBox",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "alignItems",
+															"grouping": "Properties",
+															"value": "Center",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": [
+														{
+															"fieldNo": "1d8ac45e-c1b3-4c4d-9ccd-bced1b561b51",
+															"fieldName": "ftKpiOrders",
+															"fieldParent": "7b4ac779-8c34-4f48-8ea5-e13c0517f571",
+															"fieldType": "sap.m.FormattedText",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "htmlText",
+																	"grouping": "Properties",
+																	"value": "<strong>52</strong> orders",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "styleClass",
+																	"grouping": "Properties",
+																	"value": "coatsGlass",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														},
+														{
+															"fieldNo": "ee60943c-49b7-4618-89b4-f9dcb68e1c15",
+															"fieldName": "ftKpiLines",
+															"fieldParent": "7b4ac779-8c34-4f48-8ea5-e13c0517f571",
+															"fieldType": "sap.m.FormattedText",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "htmlText",
+																	"grouping": "Properties",
+																	"value": "<strong>318</strong> lines",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "styleClass",
+																	"grouping": "Properties",
+																	"value": "coatsGlass",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														},
+														{
+															"fieldNo": "9c5da02f-5d54-4ecb-be87-b9d277158cbe",
+															"fieldName": "ftKpiReady",
+															"fieldParent": "7b4ac779-8c34-4f48-8ea5-e13c0517f571",
+															"fieldType": "sap.m.FormattedText",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "htmlText",
+																	"grouping": "Properties",
+																	"value": "<strong>49</strong> ready",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "styleClass",
+																	"grouping": "Properties",
+																	"value": "coatsGlass",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														},
+														{
+															"fieldNo": "4948d284-a486-4759-8430-593b53919b97",
+															"fieldName": "ftKpiOpen",
+															"fieldParent": "7b4ac779-8c34-4f48-8ea5-e13c0517f571",
+															"fieldType": "sap.m.FormattedText",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "htmlText",
+																	"grouping": "Properties",
+																	"value": "<strong>3</strong> open",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "styleClass",
+																	"grouping": "Properties",
+																	"value": "coatsGlass coatsGlassOpen",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														}
+													]
+												},
+												{
+													"fieldNo": "df603ab2-d053-4d82-929f-09becb23bc91",
+													"fieldName": "btnOrigFile",
+													"fieldParent": "61885a86-7006-4133-af0b-7cc420eb39fa",
+													"fieldType": "sap.m.ToggleButton",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Original file",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "icon",
+															"grouping": "Properties",
+															"value": "sap-icon://screen-split-one",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": [
+														{
+															"fieldNo": "c4000000-0000-4000-8000-000000000900",
+															"fieldName": "aggLd_btnOrigFile",
+															"fieldParent": "df603ab2-d053-4d82-929f-09becb23bc91",
+															"fieldType": "neptune.Aggregation",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "aggregation",
+																	"grouping": "Aggregation",
+																	"value": "layoutData",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": [
+																{
+																	"fieldNo": "c4000000-0000-4000-8000-000000000901",
+																	"fieldName": "ld_btnOrigFile",
+																	"fieldParent": "c4000000-0000-4000-8000-000000000900",
+																	"fieldType": "sap.m.OverflowToolbarLayoutData",
+																	"script": "",
+																	"request": [],
+																	"response": [],
+																	"attributes": [
+																		{
+																			"attribute": "priority",
+																			"grouping": "Properties",
+																			"value": "NeverOverflow",
+																			"script": "",
+																			"translation": []
+																		}
+																	],
+																	"data": []
+																}
+															]
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"fieldNo": "e814fbc5-f7af-4812-8dcf-5e2e107408b4",
+							"fieldName": "aggHeader",
+							"fieldParent": "58dcb001-0bbe-40a2-a415-1058db8647d4",
+							"fieldType": "neptune.Aggregation",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "aggregation",
+									"grouping": "Aggregation",
+									"value": "header",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "5ec2e09e-67cb-43cf-b262-7d36a220bd8e",
+									"fieldName": "dynHeader",
+									"fieldParent": "e814fbc5-f7af-4812-8dcf-5e2e107408b4",
+									"fieldType": "sap.f.DynamicPageHeader",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "pinnable",
+											"grouping": "Properties",
+											"value": "false",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "f4fe4e20-c277-4a98-a1de-825c40d38fca",
+											"fieldName": "flexHeaderControls",
+											"fieldParent": "5ec2e09e-67cb-43cf-b262-7d36a220bd8e",
+											"fieldType": "sap.m.FlexBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "wrap",
+													"grouping": "Properties",
+													"value": "Wrap",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "alignItems",
+													"grouping": "Properties",
+													"value": "Center",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "justifyContent",
+													"grouping": "Properties",
+													"value": "SpaceBetween",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "sc2_qc_orders_flexHeader",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "d0df90f3-02b9-4dd8-a4a8-2b452bfaf287",
+													"fieldName": "hboxFilters",
+													"fieldParent": "f4fe4e20-c277-4a98-a1de-825c40d38fca",
+													"fieldType": "sap.m.HBox",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "alignItems",
+															"grouping": "Properties",
+															"value": "Center",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "wrap",
+															"grouping": "Properties",
+															"value": "Wrap",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2_qc_orders_hboxFilters",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": [
+														{
+															"fieldNo": "5df51dbb-3f2c-471d-bf64-4734f048916f",
+															"fieldName": "segStatusFilter",
+															"fieldParent": "d0df90f3-02b9-4dd8-a4a8-2b452bfaf287",
+															"fieldType": "sap.m.SegmentedButton",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "selectedKey",
+																	"grouping": "Properties",
+																	"value": "all",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "selectionChange",
+																	"grouping": "Events",
+																	"value": "applyFilters()",
+																	"script": "applyFilters()",
+																	"translation": []
+																}
+															],
+															"data": [
+																{
+																	"fieldNo": "b8458f0f-8b32-4ce2-971e-bcb02091f6d7",
+																	"fieldName": "sbiAll",
+																	"fieldParent": "5df51dbb-3f2c-471d-bf64-4734f048916f",
+																	"fieldType": "sap.m.SegmentedButtonItem",
+																	"script": "",
+																	"request": [],
+																	"response": [],
+																	"attributes": [
+																		{
+																			"attribute": "key",
+																			"grouping": "Properties",
+																			"value": "all",
+																			"script": "",
+																			"translation": []
+																		},
+																		{
+																			"attribute": "text",
+																			"grouping": "Properties",
+																			"value": "All 52",
+																			"script": "",
+																			"translation": []
+																		}
+																	],
+																	"data": []
+																},
+																{
+																	"fieldNo": "5d77f97a-4c04-4249-bb65-129af4e68823",
+																	"fieldName": "sbiReady",
+																	"fieldParent": "5df51dbb-3f2c-471d-bf64-4734f048916f",
+																	"fieldType": "sap.m.SegmentedButtonItem",
+																	"script": "",
+																	"request": [],
+																	"response": [],
+																	"attributes": [
+																		{
+																			"attribute": "key",
+																			"grouping": "Properties",
+																			"value": "ready",
+																			"script": "",
+																			"translation": []
+																		},
+																		{
+																			"attribute": "text",
+																			"grouping": "Properties",
+																			"value": "Ready 49",
+																			"script": "",
+																			"translation": []
+																		}
+																	],
+																	"data": []
+																},
+																{
+																	"fieldNo": "e9757fff-57c6-440d-89e4-254ef5646f2e",
+																	"fieldName": "sbiCoats",
+																	"fieldParent": "5df51dbb-3f2c-471d-bf64-4734f048916f",
+																	"fieldType": "sap.m.SegmentedButtonItem",
+																	"script": "",
+																	"request": [],
+																	"response": [],
+																	"attributes": [
+																		{
+																			"attribute": "key",
+																			"grouping": "Properties",
+																			"value": "coats",
+																			"script": "",
+																			"translation": []
+																		},
+																		{
+																			"attribute": "text",
+																			"grouping": "Properties",
+																			"value": "For Coats 3",
+																			"script": "",
+																			"translation": []
+																		}
+																	],
+																	"data": []
+																}
+															]
+														},
+														{
+															"fieldNo": "99c9ff49-acd4-4704-b855-1048e6522ea7",
+															"fieldName": "txt_SearchOrders",
+															"fieldParent": "d0df90f3-02b9-4dd8-a4a8-2b452bfaf287",
+															"fieldType": "sap.m.SearchField",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "placeholder",
+																	"grouping": "Properties",
+																	"value": "Search PO, order or material",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "width",
+																	"grouping": "Properties",
+																	"value": "300px",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "liveChange",
+																	"grouping": "Events",
+																	"value": "applyFilters()",
+																	"script": "applyFilters()",
+																	"translation": []
+																}
+															],
+															"data": []
+														}
+													]
+												},
+												{
+													"fieldNo": "31c78aaa-2c18-4a40-bd3e-687d9e887ca0",
+													"fieldName": "ftSelInfo",
+													"fieldParent": "f4fe4e20-c277-4a98-a1de-825c40d38fca",
+													"fieldType": "sap.m.FormattedText",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "htmlText",
+															"grouping": "Properties",
+															"value": "{Orders>/summary/selInfo}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "sc2_qc_orders_selInfo",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"fieldNo": "ca76d83c-763d-462f-8e2f-cf2f9695630f",
+							"fieldName": "aggContent",
+							"fieldParent": "58dcb001-0bbe-40a2-a415-1058db8647d4",
+							"fieldType": "neptune.Aggregation",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "aggregation",
+									"grouping": "Aggregation",
+									"value": "content",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+									"fieldName": "tabOrders",
+									"fieldParent": "ca76d83c-763d-462f-8e2f-cf2f9695630f",
+									"fieldType": "sap.m.Table",
+									"script": "",
+									"bindingType": "h",
+									"bindingSource": "DataModel",
+									"bindingParentID": "fd5c5fd1-183b-449b-bb42-7cd7357e2ce8",
+									"modelPath": "Orders>/ITEMS",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "mode",
+											"grouping": "Properties",
+											"value": "MultiSelect",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "autoPopinMode",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "growing",
+											"grouping": "Properties",
+											"value": "false",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "fixedLayout",
+											"grouping": "Properties",
+											"value": "false",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "sticky",
+											"grouping": "Properties",
+											"value": "[\"ColumnHeaders\"]",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2_qc_orders_table sapUiSizeCompact",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "updateFinished",
+											"grouping": "Events",
+											"value": "handleTableUpdateFinished()",
+											"script": "handleTableUpdateFinished()",
+											"translation": []
+										},
+										{
+											"attribute": "selectionChange",
+											"grouping": "Events",
+											"value": "handleTableSelectionChange(oEvent)",
+											"script": "handleTableSelectionChange(oEvent)",
+											"translation": []
+										},
+										{
+											"attribute": "popinLayout",
+											"grouping": "Properties",
+											"value": "GridSmall",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "99e46798-e9c0-457f-b783-dfa7f47e720e",
+											"fieldName": "colOrderNum",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "importance",
+													"grouping": "Properties",
+													"value": "High",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "8f668129-3572-4c78-8d8b-2821eb04a90a",
+													"fieldName": "txtColOrderNum",
+													"fieldParent": "99e46798-e9c0-457f-b783-dfa7f47e720e",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Order Number",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "8040f0c2-a1f4-48e8-9e5b-524ffa05eb55",
+											"fieldName": "colPoNum",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [],
+											"data": [
+												{
+													"fieldNo": "685c6d85-0395-4f4e-a701-dbe39be55e91",
+													"fieldName": "txtColPoNum",
+													"fieldParent": "8040f0c2-a1f4-48e8-9e5b-524ffa05eb55",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "PO No.",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "7d00b0f0-3c0f-42f0-9699-a99810db021d",
+											"fieldName": "colLines",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "hAlign",
+													"grouping": "Properties",
+													"value": "End",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "demandPopin",
+													"grouping": "Properties",
+													"value": "true",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "minScreenWidth",
+													"grouping": "Properties",
+													"value": "Tablet",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "popinDisplay",
+													"grouping": "Properties",
+													"value": "Inline",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "importance",
+													"grouping": "Properties",
+													"value": "Low",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "a9972092-9f9f-488c-9b11-87ac0a1b5d51",
+													"fieldName": "txtColLines",
+													"fieldParent": "7d00b0f0-3c0f-42f0-9699-a99810db021d",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Lines",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "1edaa7fc-eae9-4598-a6e5-ea4d895a5fd2",
+											"fieldName": "colShipTo",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "demandPopin",
+													"grouping": "Properties",
+													"value": "true",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "minScreenWidth",
+													"grouping": "Properties",
+													"value": "Tablet",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "popinDisplay",
+													"grouping": "Properties",
+													"value": "Inline",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "importance",
+													"grouping": "Properties",
+													"value": "Low",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "577fe7de-13ff-43dd-b20a-7b57c48064d1",
+													"fieldName": "txtColShipTo",
+													"fieldParent": "1edaa7fc-eae9-4598-a6e5-ea4d895a5fd2",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Ship To Party",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "e06f1334-9f8d-4041-aeb0-e9a6b35f48c1",
+											"fieldName": "colStatus",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "importance",
+													"grouping": "Properties",
+													"value": "High",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "6b32def8-8506-4af8-9c87-4f98302791ae",
+													"fieldName": "txtColStatus",
+													"fieldParent": "e06f1334-9f8d-4041-aeb0-e9a6b35f48c1",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Status",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "747ba0df-62a1-4236-a4d3-14747f8046ae",
+											"fieldName": "colTotal",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "hAlign",
+													"grouping": "Properties",
+													"value": "End",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "deee962a-794e-43e3-9df2-569060feb5c4",
+													"fieldName": "txtColTotal",
+													"fieldParent": "747ba0df-62a1-4236-a4d3-14747f8046ae",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "Total order value",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "7d0d0424-345e-4db7-92ed-41425cf85b95",
+											"fieldName": "colAction",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.Column",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "width",
+													"grouping": "Properties",
+													"value": "9rem",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "hAlign",
+													"grouping": "Properties",
+													"value": "End",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "popinDisplay",
+													"grouping": "Properties",
+													"value": "WithoutHeader",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "13e62dcc-ec93-4530-a527-d182e4301e03",
+													"fieldName": "txtColAction",
+													"fieldParent": "7d0d0424-345e-4db7-92ed-41425cf85b95",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+											"fieldName": "cliOrder",
+											"fieldParent": "ecceb2ed-d01d-4f9c-98c8-3cff4dca1d82",
+											"fieldType": "sap.m.ColumnListItem",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Navigation",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "40e57afd-60c0-42cb-8924-83deb12c6357",
+													"fieldName": "oiOrderNum",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.ObjectIdentifier",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "title",
+															"grouping": "Properties",
+															"value": "{Orders>orderNum}",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "f7a7eb6d-f973-4f8e-91ef-10bf937497a7",
+													"fieldName": "txtPoNum",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Orders>poNum}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coatsMono",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "3f63ca4a-9fd8-43aa-a88e-b1225c963ba4",
+													"fieldName": "txtLines",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Orders>lines}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coatsMono",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "227c7828-d4c0-4adf-a549-fb6f3359c898",
+													"fieldName": "txtShipTo",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Orders>shipTo}",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "300723db-af32-4de8-a6a1-2995b2b292e1",
+													"fieldName": "osStatus",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.ObjectStatus",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Orders>statusText}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "state",
+															"grouping": "Properties",
+															"value": "{Orders>statusState}",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "630c4431-cfcc-4187-ac2a-40b76b2abcf8",
+													"fieldName": "onTotal",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.ObjectNumber",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "number",
+															"grouping": "Properties",
+															"value": "{Orders>displayTotal}",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "1791182c-b44f-41d4-9565-f10087786e9c",
+													"fieldName": "hboxCellAction",
+													"fieldParent": "14e21598-713d-49d7-baa8-26aed80ce4f5",
+													"fieldType": "sap.m.HBox",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "alignItems",
+															"grouping": "Properties",
+															"value": "Center",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "justifyContent",
+															"grouping": "Properties",
+															"value": "End",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": [
+														{
+															"fieldNo": "6c6f5b9b-55b5-4c99-a65e-4f8c31675f52",
+															"fieldName": "btnInformCoats",
+															"fieldParent": "1791182c-b44f-41d4-9565-f10087786e9c",
+															"fieldType": "sap.m.Button",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "text",
+																	"grouping": "Properties",
+																	"value": "Inform Coats",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "type",
+																	"grouping": "Properties",
+																	"value": "Emphasized",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "visible",
+																	"grouping": "Properties",
+																	"value": "{Orders>isOpen}",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "press",
+																	"grouping": "Events",
+																	"value": "Anonymous Function",
+																	"script": "sap.m.MessageToast.show(\"Coats informed for order.\");",
+																	"language": "javascript",
+																	"translation": []
+																}
+															],
+															"data": []
+														},
+														{
+															"fieldNo": "2444f160-0fe6-44ae-b828-14a7f4fec394",
+															"fieldName": "iconArrow",
+															"fieldParent": "1791182c-b44f-41d4-9565-f10087786e9c",
+															"fieldType": "sap.ui.core.Icon",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "src",
+																	"grouping": "Properties",
+																	"value": "sap-icon://slim-arrow-right",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "visible",
+																	"grouping": "Properties",
+																	"value": "{Orders>isReady}",
+																	"script": "",
+																	"translation": []
+																},
+																{
+																	"attribute": "styleClass",
+																	"grouping": "Properties",
+																	"value": "sc2_qc_orders_arrow",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						},
+						{
+							"fieldNo": "51cc77d0-19a8-412e-84f1-a19ae546d647",
+							"fieldName": "aggFooter",
+							"fieldParent": "58dcb001-0bbe-40a2-a415-1058db8647d4",
+							"fieldType": "neptune.Aggregation",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "aggregation",
+									"grouping": "Aggregation",
+									"value": "footer",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "417b5967-3473-41d1-a9a8-b5c18dcd55cb",
+									"fieldName": "tbFooter",
+									"fieldParent": "51cc77d0-19a8-412e-84f1-a19ae546d647",
+									"fieldType": "sap.m.OverflowToolbar",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "sc2_qc_orders_footerToolbar",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "19d59c51-136f-4b17-941c-8bffaff3a50e",
+											"fieldName": "txtFooterText",
+											"fieldParent": "417b5967-3473-41d1-a9a8-b5c18dcd55cb",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "All 52 are saved as drafts. Sending runs in the background: follow each order in View Orders. Open orders stay here until fixed or Coats adds the material.",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "c4000000-0000-4000-8000-000000000904",
+													"fieldName": "aggLd_txtFooterText",
+													"fieldParent": "19d59c51-136f-4b17-941c-8bffaff3a50e",
+													"fieldType": "neptune.Aggregation",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "aggregation",
+															"grouping": "Aggregation",
+															"value": "layoutData",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": [
+														{
+															"fieldNo": "c4000000-0000-4000-8000-000000000905",
+															"fieldName": "ld_txtFooterText",
+															"fieldParent": "c4000000-0000-4000-8000-000000000904",
+															"fieldType": "sap.m.OverflowToolbarLayoutData",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "priority",
+																	"grouping": "Properties",
+																	"value": "Low",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														}
+													]
+												}
+											]
+										},
+										{
+											"fieldNo": "b4c96df5-5771-4437-8f1c-838a5a0157e5",
+											"fieldName": "tbFooterSpacer",
+											"fieldParent": "417b5967-3473-41d1-a9a8-b5c18dcd55cb",
+											"fieldType": "sap.m.ToolbarSpacer",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [],
+											"data": []
+										},
+										{
+											"fieldNo": "dc9d886b-b517-4627-9e72-7be6abf0e1ec",
+											"fieldName": "btnSendAllReady",
+											"fieldParent": "417b5967-3473-41d1-a9a8-b5c18dcd55cb",
+											"fieldType": "sap.m.Button",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Send all ready (49)",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Emphasized",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "press",
+													"grouping": "Events",
+													"value": "Anonymous Function",
+													"script": "sap.m.MessageToast.show(\"Sending ready orders in background...\");",
+													"language": "javascript",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "c4000000-0000-4000-8000-000000000902",
+													"fieldName": "aggLd_btnSendAllReady",
+													"fieldParent": "dc9d886b-b517-4627-9e72-7be6abf0e1ec",
+													"fieldType": "neptune.Aggregation",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "aggregation",
+															"grouping": "Aggregation",
+															"value": "layoutData",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": [
+														{
+															"fieldNo": "c4000000-0000-4000-8000-000000000903",
+															"fieldName": "ld_btnSendAllReady",
+															"fieldParent": "c4000000-0000-4000-8000-000000000902",
+															"fieldType": "sap.m.OverflowToolbarLayoutData",
+															"script": "",
+															"request": [],
+															"response": [],
+															"attributes": [
+																{
+																	"attribute": "priority",
+																	"grouping": "Properties",
+																	"value": "NeverOverflow",
+																	"script": "",
+																	"translation": []
+																}
+															],
+															"data": []
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"fieldNo": 99999,
+			"data": [
+				{
+					"fieldNo": "fd5c5fd1-183b-449b-bb42-7cd7357e2ce8",
+					"fieldName": "Orders",
+					"fieldParent": 99999,
+					"fieldType": "neptune.model",
+					"script": "",
+					"bindingValue": "Generic Array",
+					"bindingType": "u",
+					"bindingSource": "P9",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				},
+				{
+					"fieldNo": "e52e40e2-9c20-49f2-b7a4-3b633574be04",
+					"fieldName": "GlobalFunctions",
+					"fieldParent": 99999,
+					"fieldType": "neptune.Script",
+					"script": "file://script/neptune.Script/GlobalFunctions.js",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				}
+			]
+		},
+		{
+			"fieldNo": 99998,
+			"data": []
+		}
+	],
+	"componentInterface": [],
+	"iaSettings": {
+		"denylist": [],
+		"allowlist": []
+	},
+	"ver": "26.12.14.1407",
+	"application": "sc_qc_orders",
+	"title": "SC2.0 test · Order check 1 All orders",
+	"description": "UI5 feasibility test - Order check 1 All orders",
+	"enableFileStorage": false,
+	"enableManifest": false,
+	"enableStylesheet": true,
+	"enableObfuscate": false,
+	"onlyRunLaunchpad": false,
+	"disabled": false,
+	"loadLaunchpadCode": null,
+	"loadApplicationCode": null,
+	"appType": "A",
+	"ui5_m": true,
+	"ui5_f": true,
+	"ui5_table": false,
+	"ui5_tnt": false,
+	"ui5_uxap": false,
+	"ui5_integration": false,
+	"ui5_chart": false,
+	"ui5_dxp_ui": false,
+	"ui5_theme": "sap_horizon",
+	"ui5_version": "1.148.9",
+	"ui5_language": null,
+	"ui5_url": "",
+	"cus_theme": "",
+	"css": "file:///css.css",
+	"compiledCss": "file:///compiledCss.css",
+	"header": "",
+	"manifest": "",
+	"globalScript": null,
+	"deleted": false,
+	"libHighchart": false,
+	"libHighmap": false,
+	"publicAccess": false,
+	"ui5_bootstrap": false,
+	"ui5_ionic": false,
+	"useV2AppHandler": false,
+	"compilerTarget": 3,
+	"tabWidth": null,
+	"printWidth": null,
+	"generateVersionOnActivation": false,
+	"disableIntelligence": false,
+	"activationHistoryCount": 0,
+	"package": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"apis": [],
+	"i18n": []
+}

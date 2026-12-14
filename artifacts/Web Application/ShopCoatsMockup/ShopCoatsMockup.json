@@ -1,0 +1,130 @@
+{
+	"id": "6a0c4d5e-6b84-4d5b-b004-7c12ff560b2a",
+	"createdAt": "2026-11-30T06:56:25.296Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"settings": {
+		"mainFilePath": "index.html"
+	},
+	"name": "ShopCoatsMockup",
+	"type": "react",
+	"description": "SC2.0 Phase 0 mockup",
+	"ver": "26.12.04.0924",
+	"onlyRuntime": false,
+	"package": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"roles": [],
+	"runtime": {
+		"id": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+		"createdAt": "2026-11-30T06:56:25.353Z",
+		"page": "file:///webapp-page.html",
+		"name": "ShopCoatsMockup",
+		"ver": null,
+		"publicAccess": false,
+		"assets": [
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/index-BRInT0et.js",
+				"createdAt": "2026-12-04T09:24:17.030Z",
+				"updatedAt": "2026-12-04T09:24:17.030Z",
+				"source": "file:///assets/index-BRInT0et.js"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/index-s00tGRmq.css",
+				"createdAt": "2026-12-04T09:24:16.893Z",
+				"updatedAt": "2026-12-04T09:24:16.893Z",
+				"source": "file:///assets/index-s00tGRmq.css"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/InputComposition-DoqxipV9.js",
+				"createdAt": "2026-12-04T09:24:16.103Z",
+				"updatedAt": "2026-12-04T09:24:16.103Z",
+				"source": "Y2xhc3Mgbntjb25zdHJ1Y3RvcihvKXt0aGlzLl9vbkNvbXBvc2l0aW9uPSgpPT57dGhpcy5fY29tcG9uZW50LnVwZGF0ZUNvbXBvc2l0aW9uU3RhdGUoITApfSx0aGlzLl9vbkNvbXBvc2l0aW9uRW5kPSgpPT57dGhpcy5fY29tcG9uZW50LnVwZGF0ZUNvbXBvc2l0aW9uU3RhdGUoITEpfSx0aGlzLl9jb21wb25lbnQ9b31hZGRFdmVudExpc3RlbmVycygpe2NvbnN0IG89dGhpcy5fY29tcG9uZW50LmdldElucHV0RWwoKTtvJiYoby5hZGRFdmVudExpc3RlbmVyKCJjb21wb3NpdGlvbnN0YXJ0Iix0aGlzLl9vbkNvbXBvc2l0aW9uKSxvLmFkZEV2ZW50TGlzdGVuZXIoImNvbXBvc2l0aW9udXBkYXRlIix0aGlzLl9vbkNvbXBvc2l0aW9uKSxvLmFkZEV2ZW50TGlzdGVuZXIoImNvbXBvc2l0aW9uZW5kIix0aGlzLl9vbkNvbXBvc2l0aW9uRW5kKSl9cmVtb3ZlRXZlbnRMaXN0ZW5lcnMoKXtjb25zdCBvPXRoaXMuX2NvbXBvbmVudC5nZXRJbnB1dEVsKCk7byYmKG8ucmVtb3ZlRXZlbnRMaXN0ZW5lcigiY29tcG9zaXRpb25zdGFydCIsdGhpcy5fb25Db21wb3NpdGlvbiksby5yZW1vdmVFdmVudExpc3RlbmVyKCJjb21wb3NpdGlvbnVwZGF0ZSIsdGhpcy5fb25Db21wb3NpdGlvbiksby5yZW1vdmVFdmVudExpc3RlbmVyKCJjb21wb3NpdGlvbmVuZCIsdGhpcy5fb25Db21wb3NpdGlvbkVuZCkpfX1leHBvcnR7biBhcyBkZWZhdWx0fTsK"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/InputSuggestions-D8s3_xT4.js",
+				"createdAt": "2026-12-04T09:24:16.090Z",
+				"updatedAt": "2026-12-04T09:24:16.090Z",
+				"source": "file:///assets/InputSuggestions-D8s3_xT4.js"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/ListItemStandardExpandableTextTemplate-AcOlai2u.js",
+				"createdAt": "2026-12-04T09:24:14.766Z",
+				"updatedAt": "2026-12-04T09:24:14.766Z",
+				"source": "file:///assets/ListItemStandardExpandableTextTemplate-AcOlai2u.js"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/SAP-icons-C6hzQTPq.js",
+				"createdAt": "2026-12-04T09:24:14.790Z",
+				"updatedAt": "2026-12-04T09:24:14.790Z",
+				"source": "file:///assets/SAP-icons-C6hzQTPq.js"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/assets/SAP-icons-CXvffQ-0.js",
+				"createdAt": "2026-12-04T09:24:16.123Z",
+				"updatedAt": "2026-12-04T09:24:16.123Z",
+				"source": "file:///assets/SAP-icons-CXvffQ-0.js"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/ol-insole-po-1.jpg",
+				"createdAt": "2026-12-04T09:24:09.860Z",
+				"updatedAt": "2026-12-04T09:24:09.860Z",
+				"source": "file:///files/ol-insole-po-1.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/ol-insole-po-2.jpg",
+				"createdAt": "2026-12-04T09:24:10.590Z",
+				"updatedAt": "2026-12-04T09:24:10.590Z",
+				"source": "file:///files/ol-insole-po-2.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/ol-insole-po-3.jpg",
+				"createdAt": "2026-12-04T09:24:11.633Z",
+				"updatedAt": "2026-12-04T09:24:11.633Z",
+				"source": "file:///files/ol-insole-po-3.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/sc-po-KOS2260800493-1.jpg",
+				"createdAt": "2026-12-04T09:24:11.896Z",
+				"updatedAt": "2026-12-04T09:24:11.896Z",
+				"source": "file:///files/sc-po-KOS2260800493-1.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/sc-po-KOS2260800493-2.jpg",
+				"createdAt": "2026-12-04T09:24:13.453Z",
+				"updatedAt": "2026-12-04T09:24:13.453Z",
+				"source": "file:///files/sc-po-KOS2260800493-2.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/sc-po-KOS2260800493-3.jpg",
+				"createdAt": "2026-12-04T09:24:12.750Z",
+				"updatedAt": "2026-12-04T09:24:12.750Z",
+				"source": "file:///files/sc-po-KOS2260800493-3.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/files/sc-po-KOS2260800493-4.jpg",
+				"createdAt": "2026-12-04T09:24:13.966Z",
+				"updatedAt": "2026-12-04T09:24:13.966Z",
+				"source": "file:///files/sc-po-KOS2260800493-4.jpg"
+			},
+			{
+				"runtimeId": "6A0C4D5E-6B84-4D5B-B004-7C12FF560B2A",
+				"path": "/index.html",
+				"createdAt": "2026-12-04T09:24:09.833Z",
+				"updatedAt": "2026-12-04T09:24:09.833Z",
+				"source": "PCFkb2N0eXBlIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KICA8aGVhZD4KICAgIDxtZXRhIGNoYXJzZXQ9IlVURi04IiAvPgogICAgPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xLjAiIC8+CiAgICA8dGl0bGU+U2hvcENvYXRzIDIuMCDCtyBQaGFzZSAwIG1vY2t1cDwvdGl0bGU+CiAgICA8bGluayByZWw9InByZWNvbm5lY3QiIGhyZWY9Imh0dHBzOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20iIC8+CiAgICA8bGluayBocmVmPSJodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI/ZmFtaWx5PU9wZW4rU2Fuczp3Z2h0QDQwMDs2MDA7NzAwJmRpc3BsYXk9c3dhcCIgcmVsPSJzdHlsZXNoZWV0IiAvPgogICAgPHNjcmlwdCB0eXBlPSJtb2R1bGUiIGNyb3Nzb3JpZ2luIHNyYz0iL3dlYmFwcC9TaG9wQ29hdHNNb2NrdXAvYXNzZXRzL2luZGV4LUJSSW5UMGV0LmpzIj48L3NjcmlwdD4KICAgIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgY3Jvc3NvcmlnaW4gaHJlZj0iL3dlYmFwcC9TaG9wQ29hdHNNb2NrdXAvYXNzZXRzL2luZGV4LXMwMHRHUm1xLmNzcyI+CiAgPC9oZWFkPgogIDxib2R5PgogICAgPGRpdiBpZD0icm9vdCI+PC9kaXY+CiAgPC9ib2R5Pgo8L2h0bWw+Cg=="
+			}
+		]
+	}
+}

@@ -1,0 +1,1102 @@
+@font-face {
+  font-family: "Coats Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Coats Sans Semibold";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Coats Sans Bold";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format("woff2");
+}
+/* Values from SC2.0_Design_Screens.html (s08b, s08c, s05c) */
+html:root {
+  --coats-navy: #122237;
+  --coats-blue: #005DA9;
+  --coats-cyan: #04B2E2;
+  --coats-bg: #F4F7F9;
+  --sapFontFamily: "Coats Sans", "Noto Sans", Arial, sans-serif;
+  --sapFontSemiboldFamily: "Coats Sans Semibold", "Noto Sans", Arial, sans-serif;
+  --sapFontSemiboldDuplexFamily: "Coats Sans Semibold", "Noto Sans", Arial, sans-serif;
+  --sapFontBoldFamily: "Coats Sans Bold", "Noto Sans", Arial, sans-serif;
+  --sapFontHeaderFamily: "Coats Sans Bold", "Noto Sans", Arial, sans-serif;
+  --sapButton_Emphasized_FontFamily: "Coats Sans Bold", "Noto Sans", Arial, sans-serif;
+  --sapButton_BorderCornerRadius: 999px;
+  --sapField_BorderCornerRadius: 9px;
+  --sapBackgroundColor: #f4f7f9;
+  --sapBrandColor: #005da9;
+  --sapTextColor: #10283B;
+  --sapTitleColor: #122237;
+  --sapButton_BorderColor: #D6E3E8;
+  --sapButton_TextColor: #005da9;
+  --sapButton_IconColor: #005da9;
+  --sapButton_Emphasized_Background: #005da9;
+  --sapButton_Emphasized_BorderColor: #005da9;
+  --sapButton_Emphasized_Hover_Background: #004a87;
+  --sapContent_LabelColor: #597180;
+  --sapField_TextColor: #10283B;
+  --sapList_BorderColor: #E7EEF1;
+  --sapList_HeaderBorderColor: #D6E3E8;
+  --sapList_HeaderBackground: #fff;
+  --sapList_TextColor: #10283B;
+  --sapList_Hover_Background: #F7FAFB;
+  --sapShell_Background: #f4f7f9;
+}
+
+.sapUxAPObjectPageLayout, .sapUxAPObjectPageWrapper, .sapUxAPObjectPageContainer, .sapUxAPObjectPageSection, .sapUxAPObjectPageSubSection, .sapFFCL, .sapFFCLColumnContent, .sc2ov_filePage, .sc2ov_filePage > section, .sc2ov_main > section {
+  background: var(--coats-bg) !important;
+}
+
+.sapUxAPObjectPageSectionContainer {
+  padding: 0 !important;
+}
+
+.sapUxAPObjectPageSection, .sapUxAPObjectPageSubSection {
+  padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.sapUxAPBlockContainer {
+  background: transparent !important;
+}
+
+.sapUxAPObjectPageSubSectionHeader, .sapUxAPObjectPageSectionHeader {
+  display: none !important;
+}
+
+.sapUxAPAnchorBar, .sapUxAPObjectPageNavigation, .sapFDynamicPageToggleHeaderIndicator, .sapUxAPObjectPageHeaderContentPinBtn {
+  display: none !important;
+}
+
+.sapFFCLArrow, .sapFFCLColumnSeparator {
+  display: none !important;
+}
+
+/* Photo band (design band h 124, padding 12px 28px) */
+.coatsBand.sapFDynamicPageTitle, .coatsBand .sapFDynamicPageTitleWrapper {
+  background: linear-gradient(90deg, rgba(18, 34, 55, 0.94) 0%, rgba(18, 34, 55, 0.75) 55%, rgba(18, 34, 55, 0.45) 100%), url("/media/root/coats/coats-hero.webp") center 40%/cover no-repeat, #122237 !important;
+}
+
+.coatsBand.sapFDynamicPageTitle {
+  min-height: 124px;
+  box-sizing: border-box;
+  padding: 12px 28px !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  cursor: default;
+}
+
+.coatsBand .sapFDynamicPageTitleMain {
+  align-items: center;
+}
+
+.coatsEyebrow.sapMText {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 10px;
+  color: #70DEF5 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 12px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  margin-bottom: 6px;
+}
+
+.coatsEyebrow.sapMText::before {
+  content: "";
+  width: 28px;
+  height: 3px;
+  background: var(--coats-cyan);
+  flex: none;
+}
+
+.coatsBand .sc2ov_orderNo, .coatsBand .sc2ov_orderNo span {
+  color: #fff !important;
+  font-size: 34px !important;
+  line-height: 1.15 !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.sc2ov_metaRow {
+  margin-top: 8px;
+  gap: 10px;
+}
+
+.sc2ov_meta, .sc2ov_meta strong {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 14px;
+}
+
+.sc2ov_meta strong {
+  color: #fff !important;
+}
+
+.sc2ov_normal {
+  gap: 8px;
+  margin-right: 16px;
+}
+
+.sc2ov_normal .sapMText {
+  color: #fff !important;
+  font-size: 14px;
+  font-family: var(--sapFontBoldFamily);
+}
+
+.sc2ov_normal .sapUiIcon {
+  color: #fff !important;
+  opacity: 0.8;
+  font-size: 16px;
+}
+
+.coatsBand .sapMBtn {
+  height: 34px !important;
+  padding: 0 !important;
+}
+
+.coatsBand .sapMBtnInner {
+  height: 34px !important;
+  padding: 0 14px !important;
+  border-radius: 999px !important;
+  background: var(--coats-blue) !important;
+  border: 0 !important;
+}
+
+.coatsBand .sapMBtnInner .sapMBtnContent {
+  color: #fff !important;
+  font-size: 12.5px !important;
+  line-height: 34px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+}
+
+.coatsBand .sapMBtnInner .sapUiIcon {
+  color: #fff !important;
+  font-size: 14px !important;
+  line-height: 34px !important;
+  margin-right: 6px;
+}
+
+.coatsBand .sapMBtnInner.sapMToggleBtnPressed {
+  background: #fff !important;
+  border: 0 !important;
+  box-shadow: inset 0 0 0 2px #005DA9 !important;
+}
+
+.coatsBand .sapMBtnInner.sapMToggleBtnPressed .sapMBtnContent, .coatsBand .sapMBtnInner.sapMToggleBtnPressed .sapUiIcon {
+  color: #005DA9 !important;
+}
+
+/* Status tags (design .st) */
+.sc2ov_st.sapMObjStatus {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.sc2ov_st.sapMObjStatus::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.sc2ov_st .sapMObjStatusText {
+  font-size: 12px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  white-space: nowrap;
+}
+
+.sc2ov_st.sapMObjStatusInformation {
+  background: #E2EEF8 !important;
+}
+
+.sc2ov_st.sapMObjStatusInformation, .sc2ov_st.sapMObjStatusInformation .sapMObjStatusText {
+  color: #004A87 !important;
+}
+
+/* Page body (design: 24px sides, 12px gaps, aside 248px) */
+.sc2ov_body {
+  padding: 16px 24px 24px;
+  gap: 14px;
+}
+
+.sc2ov_left {
+  gap: 12px;
+  min-width: 0;
+}
+
+.sc2ov_aside {
+  width: 248px;
+  flex: none;
+  gap: 14px;
+}
+
+.sc2ov_card {
+  background: #fff;
+  border: 1px solid #D6E3E8;
+  border-radius: 16px;
+  box-shadow: 0 0.5rem 1.5rem rgba(18, 34, 55, 0.05);
+  overflow: hidden;
+}
+
+/* Who / Delivery / References (design .blk) */
+.sc2ov_blk {
+  padding: 12px 16px;
+  border-right: 1px solid #E7EEF1;
+  gap: 4px;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.sc2ov_blk:last-child {
+  border-right: 0;
+}
+
+.sc2ov_blkH {
+  gap: 8px;
+  margin-bottom: 6px;
+  align-items: center;
+}
+
+.sc2ov_blkH .sapUiIcon {
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  border-radius: 8px;
+  background: #EEF5F7;
+  color: var(--coats-blue) !important;
+  font-size: 12px;
+  text-align: center;
+}
+
+.sc2ov_blkH .sapMTitle, .sc2ov_blkH .sapMTitle span {
+  font-size: 13px !important;
+  color: #122237 !important;
+  font-family: var(--sapFontBoldFamily) !important;
+}
+
+.sc2ov_blk .sapMLabel {
+  font-size: 12px !important;
+  color: #597180 !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+  margin-top: 2px;
+}
+
+.sc2ov_blk .sapMInputBase {
+  height: 30px !important;
+}
+
+.sc2ov_blk .sapMInputBaseContentWrapper {
+  height: 30px !important;
+  background: #F7FAFB !important;
+  border: 1px solid #D6E3E8 !important;
+  border-radius: 9px !important;
+  box-shadow: none !important;
+}
+
+.sc2ov_blk .sapMInputBaseContentWrapper::before, .sc2ov_blk .sapMInputBaseContentWrapper::after {
+  display: none !important;
+}
+
+.sc2ov_blk .sapMInputBaseInner {
+  height: 28px !important;
+  line-height: 28px !important;
+  padding: 0 11px !important;
+  font-size: 13.5px !important;
+  color: #33495A !important;
+}
+
+.sc2ov_em.sapMText {
+  font-size: 11.5px !important;
+  color: #597180 !important;
+}
+
+/* Card title (design .ct) */
+.sc2ov_ct {
+  padding: 12px 16px 8px;
+  gap: 10px;
+  align-items: center;
+}
+
+.sc2ov_ct .sapMTitle, .sc2ov_ct .sapMTitle span {
+  font-size: 17px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #122237 !important;
+}
+
+.sc2ov_ct .sapMText {
+  font-size: 12.5px !important;
+  color: #597180 !important;
+}
+
+/* Lines table (design .tbl.dense) */
+.sc2ov_lines .sapMListTblHeaderCell {
+  padding-top: 9px !important;
+  padding-bottom: 9px !important;
+}
+
+.sc2ov_lines .sapMListTblHeaderCell .sapMText {
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 11px !important;
+  color: #597180 !important;
+  font-family: var(--sapFontBoldFamily) !important;
+}
+
+.sc2ov_lines .sapMListTblCell {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  vertical-align: middle !important;
+}
+
+.sc2ov_lines .sapMListTblCell .sapMText {
+  font-size: 12.5px;
+}
+
+.sc2ov_lines .sapMLIB {
+  cursor: pointer;
+}
+
+.sc2ov_lines .sapMLIBSelected, .sc2ov_lines .sapMLIBSelected > td {
+  background: #E6F7FC !important;
+}
+
+.sc2ov_num.sapMText {
+  font-family: var(--sapFontSemiboldFamily) !important;
+  font-variant-numeric: tabular-nums;
+  color: #10283B;
+}
+
+.sc2ov_mut.sapMText {
+  color: #597180 !important;
+}
+
+.sc2ov_mat.sapMText {
+  color: var(--coats-blue) !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.sc2ov_matSub.sapMText {
+  font-size: 11.5px !important;
+  color: #597180 !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+}
+
+/* Order value card (design aside .totals column) */
+.sc2ov_valCard {
+  padding: 16px 18px;
+}
+
+.sc2ov_valT.sapMText {
+  font-size: 15px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #10283B !important;
+}
+
+.sc2ov_valSub.sapMText {
+  font-size: 12.5px !important;
+  color: #597180 !important;
+  margin: 2px 0 12px;
+}
+
+.sc2ov_tot {
+  border: 1px solid #D6E3E8;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.sc2ov_totRow {
+  padding: 7px 14px;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #E7EEF1;
+}
+
+.sc2ov_totRow:first-child {
+  border-top: 0;
+}
+
+.sc2ov_totRow .sapMLabel {
+  font-size: 11px !important;
+  color: #597180 !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+}
+
+.sc2ov_totRow .sapMText {
+  font-size: 14px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  font-variant-numeric: tabular-nums;
+  color: #10283B;
+}
+
+.sc2ov_grand {
+  background: #122237;
+  border-top: 0 !important;
+}
+
+.sc2ov_grand .sapMLabel {
+  color: #70DEF5 !important;
+}
+
+.sc2ov_grand .sapMText {
+  color: #fff !important;
+}
+
+/* Delivery card (design: 6px bar, line-2 track, blue fill) */
+.sc2ov_delCard {
+  padding: 16px 18px;
+  gap: 10px;
+}
+
+.sc2ov_delRow {
+  justify-content: space-between;
+}
+
+.sc2ov_delRow .sapMText {
+  font-size: 13px;
+}
+
+.sc2ov_delRow .sc2ov_mut.sapMText {
+  color: #597180 !important;
+}
+
+.sc2ov_delRow .sc2ov_b.sapMText {
+  font-family: var(--sapFontBoldFamily) !important;
+}
+
+.sc2ov_prog.sapMPI {
+  height: 6px !important;
+  min-height: 6px !important;
+  border-radius: 3px !important;
+  background: #E7EEF1 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+.sc2ov_prog .sapMPIBarRemaining {
+  background: #E7EEF1 !important;
+  border: 0 !important;
+}
+
+.sc2ov_prog .sapMPIBar {
+  background: #005DA9 !important;
+  border-radius: 3px !important;
+}
+
+.sc2ov_prog .sapMPIText {
+  display: none !important;
+}
+
+/* Side pane (design s08c / s05c): value strip + card; the file card fills the height (24px above the footer) and scrolls both ways */
+.sc2ov_filePage > section {
+  overflow: hidden !important;
+}
+
+.sc2ov_fileBody {
+  height: 100%;
+  box-sizing: border-box;
+  padding: 16px 24px 24px 12px;
+  gap: 12px;
+  flex-wrap: nowrap !important;
+}
+
+.sc2ov_fileBody > .sapMFlexItem {
+  flex: none;
+}
+
+.sc2ov_fileBody > .sc2ov_fileCard {
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+}
+
+.sc2ov_fileCard > .sapMFlexItem {
+  flex: none;
+}
+
+.sc2ov_fileCard > .sapMFlexItem:last-child {
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  position: relative;
+}
+
+.sc2ov_fileCard > .sapMFlexItem:last-child > .sc2ov_xlScroll {
+  position: absolute !important;
+  inset: 0;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* Scrollbars always visible on the file grid (macOS hides overlay scrollbars) */
+.sc2ov_xlScroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.sc2ov_xlScroll::-webkit-scrollbar-track {
+  background: #F1F4F6;
+}
+
+.sc2ov_xlScroll::-webkit-scrollbar-thumb {
+  background: #B8C7CF;
+  border-radius: 6px;
+  border: 2px solid #F1F4F6;
+}
+
+.sc2ov_xlScroll::-webkit-scrollbar-thumb:hover {
+  background: #8FA3AE;
+}
+
+.sc2ov_xlScroll::-webkit-scrollbar-corner {
+  background: #F1F4F6;
+}
+
+.sc2ov_valStrip {
+  padding: 10px 14px;
+  gap: 12px;
+  align-items: center;
+}
+
+.sc2ov_valStrip .sc2ov_valT.sapMText {
+  font-size: 14px !important;
+}
+
+.sc2ov_valStrip .sc2ov_valSub.sapMText {
+  font-size: 12px !important;
+  margin: 0;
+}
+
+.sc2ov_hTot {
+  margin-left: auto;
+  border: 1px solid #D6E3E8;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.sc2ov_hTot > div {
+  padding: 7px 14px;
+  border-left: 1px solid #E7EEF1;
+  text-align: right;
+  align-items: flex-end;
+}
+
+.sc2ov_hTot > div:first-child {
+  border-left: 0;
+}
+
+.sc2ov_hTot .sapMLabel {
+  font-size: 11px !important;
+  color: #597180 !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+  white-space: nowrap;
+}
+
+.sc2ov_hTot .sapMText {
+  font-size: 14px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.sc2ov_hTot .sc2ov_grand .sapMLabel {
+  color: #70DEF5 !important;
+}
+
+.sc2ov_paneH {
+  padding: 12px 16px;
+  gap: 10px;
+  align-items: center;
+  border-bottom: 1px solid #D6E3E8;
+}
+
+.sc2ov_paneH .sapMTitle, .sc2ov_paneH .sapMTitle span {
+  font-size: 14px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #10283B !important;
+  white-space: nowrap;
+}
+
+.sc2ov_xls {
+  width: 24px;
+  height: 30px;
+  border-radius: 4px;
+  background: #1D6F42;
+  color: #fff !important;
+  font-size: 7px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  display: flex !important;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 3px;
+  box-sizing: border-box;
+}
+
+.sc2ov_fileInfo {
+  padding: 10px 16px;
+  border-bottom: 1px solid #E7EEF1;
+  background: #F7FAFB;
+  font-size: 12.5px;
+  color: #597180;
+}
+
+.sc2ov_fileInfo strong {
+  color: #10283B;
+}
+
+/* Excel grid (design .xl: 12px, cells 4px 7px, th 11px); min width so a narrow pane scrolls sideways */
+.sc2ov_xl {
+  margin: 10px;
+  min-width: 700px;
+}
+
+.sc2ov_xl table {
+  border-collapse: collapse !important;
+  table-layout: fixed;
+}
+
+.sc2ov_xl .sapMListTblCell, .sc2ov_xl .sapMListTblHeaderCell {
+  box-sizing: border-box !important;
+  line-height: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sc2ov_xl .sapMListTblHeaderCell {
+  background: #F1F4F6 !important;
+  border: 1px solid #DCE3E7 !important;
+  padding: 4px 6px !important;
+  text-align: center !important;
+}
+
+.sc2ov_xl .sapMListTblHeaderCell .sapMText {
+  font-size: 11px !important;
+  color: #5E6B73 !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+.sc2ov_xl .sapMListTblCell {
+  border: 1px solid #E3E9EC !important;
+  padding: 4px 7px !important;
+  background: #fff;
+}
+
+.sc2ov_xl .sapMListTblCell .sapMText {
+  font-size: 12px !important;
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sc2ov_xl .sapMLIB {
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.sc2ov_xl .sapMListTblCell:nth-child(2) {
+  background: #F1F4F6 !important;
+  text-align: center;
+}
+
+.sc2ov_xl .sapMListTblCell:nth-child(2) .sapMText {
+  font-size: 11px !important;
+  color: #5E6B73 !important;
+}
+
+.sc2ov_xl .xlHd .sapMListTblCell {
+  background: #EAF2EC !important;
+}
+
+.sc2ov_xl .xlHd .sapMListTblCell .sapMText {
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #1F4E33 !important;
+}
+
+.sc2ov_xl .xlDim .sapMListTblCell:not(:nth-child(2)) .sapMText {
+  color: #A3B0B7 !important;
+}
+
+.sc2ov_xl .xlHl .sapMListTblCell:not(:nth-child(2)) {
+  background: #D7EEF9 !important;
+}
+
+.sc2ov_xl .xlHl .sapMListTblCell:not(:nth-child(2)) .sapMText {
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #122237 !important;
+}
+
+.sc2ov_xl .xlHl .sapMListTblCell:nth-child(2) {
+  background: var(--coats-blue) !important;
+}
+
+.sc2ov_xl .xlHl .sapMListTblCell:nth-child(2) .sapMText {
+  color: #fff !important;
+  font-family: var(--sapFontBoldFamily) !important;
+}
+
+/* FCL split when a pane is open beside the order (design ~58/42): class set by setPane() only while two columns show, so closing still animates; pinned-column fix so the pane never renders empty */
+.sc2ov_split .sapFFCLColumnBegin {
+  width: 58% !important;
+}
+
+.sc2ov_split .sapFFCLColumnMid {
+  width: 42% !important;
+}
+
+.sapFFCL .sapFFCLPinnedColumn > .sapFFCLColumnContent {
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  width: 100% !important;
+}
+
+/* Round icon buttons (design .ib) */
+.sc2ov_ib.sapMBtn {
+  height: 30px !important;
+  padding: 0 !important;
+  margin-left: 6px;
+}
+
+.sc2ov_ib .sapMBtnInner {
+  width: 30px !important;
+  min-width: 30px !important;
+  height: 30px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  border: 0 !important;
+  box-shadow: inset 0 0 0 1px #D6E3E8 !important;
+}
+
+.sc2ov_ib .sapUiIcon {
+  color: #005DA9 !important;
+  font-size: 13px !important;
+  line-height: 30px !important;
+  width: 30px !important;
+  margin: 0 !important;
+}
+
+/* Line detail (design s05c: pane-h + three layers) */
+.sc2ov_lineH {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+.sc2ov_lineT.sapMTitle, .sc2ov_lineT span {
+  font-size: 16px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #10283B !important;
+  white-space: nowrap;
+}
+
+.sc2ov_linePos.sapMText {
+  font-size: 12.5px !important;
+  white-space: nowrap;
+}
+
+.sc2ov_layers {
+  position: relative;
+  padding: 12px 16px 16px 42px;
+}
+
+.sc2ov_layers::before {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: 28px;
+  bottom: 36px;
+  width: 2px;
+  background: linear-gradient(#D6E3E8, #04B2E2, #005DA9);
+}
+
+.sc2ov_lay {
+  position: relative;
+  margin-bottom: 9px;
+  border-radius: 14px;
+  border: 1px solid #D6E3E8;
+  background: #fff;
+  padding: 9px 12px;
+  gap: 5px;
+}
+
+.sc2ov_lay:last-child {
+  margin-bottom: 0;
+}
+
+.sc2ov_lay::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  top: 12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid #D6E3E8;
+}
+
+.sc2ov_layU::before {
+  border-color: #04B2E2;
+}
+
+.sc2ov_layP::before {
+  border-color: #005DA9;
+  background: #005DA9;
+}
+
+.sc2ov_layH {
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+.sc2ov_layT.sapMText {
+  font-size: 13px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #10283B !important;
+  white-space: nowrap;
+}
+
+.sc2ov_laySub.sapMText {
+  font-size: 13px !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+  white-space: nowrap;
+}
+
+.sc2ov_chip.sapMText {
+  display: inline-flex !important;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid #D6E3E8;
+  font-size: 11.5px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+  color: #005DA9 !important;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.sc2ov_kv {
+  gap: 12px;
+  align-items: baseline;
+}
+
+.sc2ov_kvL.sapMText {
+  flex: none;
+  width: 128px;
+  font-size: 12.5px !important;
+  color: #597180 !important;
+}
+
+.sc2ov_kvV.sapMText {
+  font-size: 12.5px !important;
+  font-family: var(--sapFontSemiboldFamily) !important;
+  color: #10283B !important;
+}
+
+.sc2ov_kvV.sc2ov_blue.sapMText {
+  color: #005DA9 !important;
+}
+
+/* Footer: full width under both columns (design .foot 64px; .btn 40px; .btn.ghost) */
+.sc2ov_main > .sapMPageFooter {
+  height: 64px !important;
+}
+
+.sc2ov_main.sapMPageWithFooter > section {
+  bottom: 64px !important;
+}
+
+.sc2ov_foot {
+  box-sizing: border-box !important;
+  height: 64px !important;
+  padding: 0 24px !important;
+  background: #fff !important;
+  border-top: 1px solid #D6E3E8 !important;
+  box-shadow: 0 -8px 24px rgba(18, 34, 55, 0.06) !important;
+  border-radius: 0 !important;
+}
+
+.sc2ov_foot .sapMBtn {
+  height: 40px !important;
+  padding: 0 !important;
+  margin-left: 10px;
+}
+
+.sc2ov_foot .sapMBtn:first-child {
+  margin-left: 0;
+}
+
+.sc2ov_foot .sapMBtnInner {
+  height: 40px !important;
+  padding: 0 18px !important;
+  border-radius: 999px !important;
+}
+
+.sc2ov_foot .sapMBtnInner .sapMBtnContent {
+  font-size: 14px !important;
+  line-height: 38px !important;
+  font-family: var(--sapFontBoldFamily) !important;
+}
+
+.sc2ov_foot .sapMBtnInner .sapUiIcon {
+  line-height: 38px !important;
+  margin-right: 6px;
+}
+
+.sc2ov_foot .sapMBtnInner.sapMBtnDefault, .sc2ov_foot .sapMBtnInner.sapMBtnTransparent {
+  background: #fff !important;
+  border: 0 !important;
+  box-shadow: inset 0 0 0 1px #D6E3E8 !important;
+}
+
+.sc2ov_foot .sapMBtnInner.sapMBtnDefault .sapMBtnContent, .sc2ov_foot .sapMBtnInner.sapMBtnDefault .sapUiIcon {
+  color: var(--coats-blue) !important;
+}
+
+.sapUiIcon, .sapMBtnIcon {
+  font-family: "SAP-icons" !important;
+}
+
+/* Phone (375): band stacks with Original file below, lines in pop-in, file pane full screen, line detail compact, Watch/Print in the footer overflow */
+@media (max-width: 600px) {
+  .sc2ov_body {
+    flex-direction: column !important;
+    padding: 12px !important;
+  }
+  .sc2ov_aside {
+    width: 100%;
+  }
+  .sc2ov_wdr {
+    flex-direction: column !important;
+  }
+  .sc2ov_blk {
+    border-right: 0;
+    border-bottom: 1px solid #E7EEF1;
+  }
+  .sc2ov_fileBody {
+    padding: 12px;
+  }
+  .sapUxAPObjectPageSubSectionContainer {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .coatsBand.sapFDynamicPageTitle {
+    padding: 12px 16px !important;
+  }
+  .coatsBand .sc2ov_orderNo, .coatsBand .sc2ov_orderNo span {
+    font-size: 26px !important;
+  }
+  .sc2ov_normal {
+    display: none !important;
+  }
+  .coatsBand .sapFDynamicPageTitleMainInner {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100%;
+  }
+  .coatsBand .sapFDynamicPageTitleMainHeading {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  .coatsBand .sapFDynamicPageTitleMainContent {
+    display: none !important;
+  }
+  .coatsBand .sapFDynamicPageTitleMainActions {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: none !important;
+    padding: 0 !important;
+    margin-top: 10px;
+  }
+  .coatsBand .sapFDynamicPageTitleActionsBar {
+    width: 100% !important;
+    padding: 0 !important;
+    justify-content: flex-start !important;
+  }
+  .coatsBand .sapFDynamicPageTitleActionsBar > * {
+    margin-left: 0 !important;
+  }
+  .sc2ov_foot {
+    padding: 0 12px !important;
+  }
+  .sc2ov_foot .sapMBtn {
+    margin-left: 8px;
+  }
+  .sc2ov_foot .sapMBtnInner {
+    padding: 0 14px !important;
+  }
+  .sc2ov_valStrip {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 8px;
+  }
+  .sc2ov_hTot {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+  .sc2ov_hTot > div {
+    flex: 1 1 0 !important;
+    min-width: 0;
+    padding: 6px 10px !important;
+  }
+  .sc2ov_hTot .sapMLabel {
+    font-size: 10.5px !important;
+    white-space: normal !important;
+  }
+  .sc2ov_fullBtn {
+    display: none !important;
+  }
+  .sc2ov_lineH .sc2ov_st {
+    display: none !important;
+  }
+  .sc2ov_lineH {
+    padding-left: 12px !important;
+    padding-right: 10px !important;
+    gap: 6px !important;
+  }
+  .sc2ov_layers {
+    padding: 10px 12px 12px 34px !important;
+  }
+  .sc2ov_layers::before {
+    left: 18px !important;
+  }
+  .sc2ov_lay::before {
+    left: -21px !important;
+  }
+  .sc2ov_kv {
+    gap: 8px !important;
+    align-items: flex-start !important;
+  }
+  .sc2ov_kvL.sapMText {
+    width: 96px !important;
+  }
+  .sc2ov_kvV.sapMText {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .sc2ov_layH {
+    flex-wrap: wrap !important;
+  }
+}

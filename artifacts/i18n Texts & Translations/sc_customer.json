@@ -1,0 +1,24 @@
+{
+	"id": "9efe45cc-1ae8-f111-91f2-000d3ab01fa5",
+	"createdAt": "2026-11-24T15:22:04.730Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"attributes": [],
+	"locales": [
+		{
+			"isoCode": "EN",
+			"locale": "en"
+		}
+	],
+	"name": "sc_customer",
+	"description": null,
+	"fallbackLocale": "EN",
+	"application": "sc_customer",
+	"ver": "26.11.24.1522",
+	"package": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"active": true,
+	"deleted": true,
+	"baseModelId": null,
+	"enhancedBy": [],
+	"baseModel": null,
+	"apps": []
+}

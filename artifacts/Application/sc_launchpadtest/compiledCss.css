@@ -1,0 +1,371 @@
+:root {
+  --sc-navy:#122237;
+  --sc-blue:#005DA9;
+  --sc-cyan:#04B2E2;
+  --sc-cyan2:#70DEF5;
+  --sc-ink:#10283B;
+  --sc-muted:#597180;
+  --sc-line:#D6E3E8;
+  --sc-mist:#EEF5F7;
+  --sc-hero:url("/media/root/coats/coats-hero.webp");
+  --sc-th:url("/media/root/coats/pl_th_factory.jpg"),var(--sc-hero);
+  --sc-ol:url("/media/root/coats/pl_ol_factory.jpg"),var(--sc-hero);
+  --sc-sc:url("/media/root/coats/pl_structural.jpg"),var(--sc-hero);
+}
+
+.sc2-page, .sc2-page *:not(.sapUiIcon):not([class*=Icon]) {
+  font-family: "Open Sans", "Coats Sans", Arial, sans-serif;
+}
+
+.sc2-page.sapMPage {
+  background: #F4F8FA;
+}
+
+.sc2-page .sapUiIcon, .sc2-page .sapMBtnIcon {
+  font-family: "SAP-icons" !important;
+}
+
+.sc2-hdr.sapTntToolHeader {
+  height: 58px;
+  padding: 0 28px;
+  background: #fff;
+  box-shadow: 0 1px 0 var(--sc-line);
+  position: relative;
+}
+
+.sc2-logo {
+  border-radius: 50%;
+}
+
+.sc2-brand.sapMTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--sc-ink);
+  padding-left: 14px;
+  margin-left: 4px;
+  border-left: 1px solid var(--sc-line);
+}
+
+.sc2-env.sapTntInfoLabel {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 32px;
+  line-height: 32px;
+  padding: 0 20px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  max-width: none;
+}
+
+.sc2-env.sapTntInfoLabel .sapTntInfoLabelInner, .sc2-env .sapTntInfoLabelText {
+  font-weight: 800;
+  font-size: 13px;
+  color: #fff;
+  letter-spacing: 0.08em;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.sc2-env .sapUiIcon {
+  color: #fff;
+  font-size: 9px;
+  margin-right: 8px;
+}
+
+.sc2-env-dev.sapTntInfoLabel {
+  background: #C8102E !important;
+  box-shadow: 0 0 0 4px rgba(200, 16, 46, 0.15);
+}
+
+.sc2-env-uat.sapTntInfoLabel {
+  background: #A84300 !important;
+  box-shadow: 0 0 0 4px rgba(168, 67, 0, 0.15);
+}
+
+.sc2-round.sapMBtn .sapMBtnInner {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--sc-line) !important;
+}
+
+.sc2-round .sapMBtnIcon {
+  color: var(--sc-blue);
+}
+
+.sc2-who {
+  margin: 0 10px 0 6px;
+}
+
+.sc2-who-n.sapMText {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--sc-ink);
+}
+
+.sc2-who-r.sapMText {
+  font-size: 12px;
+  color: var(--sc-muted);
+}
+
+.sc2-av.sapMAvatar, .sc2-av.sapFAvatar {
+  background: var(--sc-navy) !important;
+}
+
+.sc2-av .sapMAvatarInitialsHolder, .sc2-av .sapFAvatarInitialsHolder {
+  color: #fff !important;
+  font-weight: 800;
+}
+
+.sc2-hero {
+  position: relative;
+  padding: 40px 40px 140px;
+  color: #fff;
+  background: linear-gradient(90deg, rgba(18, 34, 55, 0.98) 0%, rgba(18, 34, 55, 0.85) 45%, rgba(18, 34, 55, 0.2) 100%), var(--sc-hero) center/cover, var(--sc-navy);
+}
+
+.sc2-hero:after {
+  content: "";
+  position: absolute;
+  left: -2%;
+  right: -2%;
+  bottom: 118px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, transparent, var(--sc-cyan) 35%, var(--sc-cyan2) 60%, transparent);
+  box-shadow: 0 0 14px 2px rgba(4, 178, 226, 0.55);
+  transform: rotate(-1.2deg);
+}
+
+.sc2-eyebrow.sapMText {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sc-cyan2);
+  margin-bottom: 10px;
+}
+
+.sc2-eyebrow.sapMText:before {
+  content: "";
+  width: 38px;
+  height: 3px;
+  background: var(--sc-cyan);
+  border-radius: 3px;
+}
+
+.sc2-hello.sapMTitle {
+  font-size: clamp(30px, 4vw, 52px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #fff;
+  white-space: normal;
+}
+
+.sc2-sub.sapMText {
+  max-width: 640px;
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #D3E5EC;
+}
+
+.sc2-tiles {
+  gap: 22px;
+  padding: 0 40px;
+  margin-top: -112px;
+  position: relative;
+  z-index: 1;
+}
+
+.sc2-tile {
+  flex: 1 1 300px;
+  min-width: 0;
+  height: 300px;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 24px 24px 22px;
+  color: #fff;
+  box-shadow: 0 18px 40px -18px rgba(18, 34, 55, 0.55);
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+
+.sc2-tile:hover {
+  transform: translateY(-3px);
+}
+
+.sc2-tile-cust {
+  background: linear-gradient(0deg, rgba(0, 93, 169, 0.97) 8%, rgba(0, 74, 135, 0.6) 55%, rgba(18, 34, 55, 0.1)), var(--sc-th);
+  background-size: cover;
+  background-position: center;
+}
+
+.sc2-tile-cs {
+  background: linear-gradient(0deg, rgba(18, 34, 55, 0.97) 8%, rgba(18, 34, 55, 0.55) 55%, rgba(18, 34, 55, 0.1)), var(--sc-ol);
+  background-size: cover;
+  background-position: center;
+}
+
+.sc2-tile-adm {
+  background: linear-gradient(0deg, rgba(18, 34, 55, 0.97) 8%, rgba(18, 34, 55, 0.55) 55%, rgba(18, 34, 55, 0.1)), var(--sc-sc);
+  background-size: cover;
+  background-position: center;
+}
+
+.sc2-tile-role.sapMText {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sc-cyan2);
+}
+
+.sc2-tile-title.sapMTitle {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #fff;
+  margin: 6px 0 8px;
+  white-space: normal;
+}
+
+.sc2-tile-desc.sapMText {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #D3E5EC;
+  padding-right: 12px;
+}
+
+.sc2-go.sapMBtn {
+  flex: none;
+}
+
+.sc2-go.sapMBtn .sapMBtnInner {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #fff;
+  border: 0;
+}
+
+.sc2-go .sapMBtnIcon {
+  color: var(--sc-blue);
+  font-size: 18px;
+}
+
+.sc2-annhead {
+  padding: 34px 40px 12px;
+}
+
+.sc2-annhead .sapMTitle {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--sc-ink);
+}
+
+.sc2-annhead .sapMLnk {
+  font-weight: 700;
+}
+
+.sc2-anns {
+  gap: 22px;
+  padding: 0 40px 40px;
+}
+
+.sc2-ann {
+  flex: 1 1 300px;
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--sc-line);
+  border-radius: 16px;
+  padding: 16px;
+  gap: 14px;
+}
+
+.sc2-ann-img {
+  flex: none;
+  width: 76px;
+  height: 76px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+}
+
+.sc2-img-th {
+  background-image: var(--sc-th);
+}
+
+.sc2-img-ol {
+  background-image: var(--sc-ol);
+}
+
+.sc2-img-br {
+  background-image: var(--sc-hero);
+}
+
+.sc2-ann-tx {
+  min-width: 0;
+  margin-left: 14px;
+}
+
+.sc2-ann-meta.sapMText {
+  font-size: 12.5px;
+  color: var(--sc-muted);
+}
+
+.sc2-ann-title.sapMTitle {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--sc-ink);
+  margin: 3px 0;
+  white-space: normal;
+}
+
+.sc2-ann-body.sapMText {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--sc-muted);
+}
+
+@media (max-width: 700px) {
+  .sc2-hdr.sapTntToolHeader {
+    padding: 0 14px;
+  }
+  .sc2-env.sapTntInfoLabel {
+    position: static;
+    transform: none;
+    padding: 0 10px;
+    font-size: 11px;
+  }
+  .sc2-who, .sc2-round {
+    display: none;
+  }
+  .sc2-hero {
+    padding: 26px 18px 120px;
+  }
+  .sc2-tiles, .sc2-anns {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .sc2-annhead {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .sc2-tile {
+    height: 230px;
+    flex-basis: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sc2-tile {
+    transition: none;
+  }
+}

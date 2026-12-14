@@ -1,0 +1,24 @@
+{
+	"id": "ab3b6f61-c5f7-f111-b19d-6045bddfd01e",
+	"createdAt": "2026-12-14T13:50:57.103Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"attributes": [],
+	"locales": [
+		{
+			"isoCode": "EN",
+			"locale": "en"
+		}
+	],
+	"name": "sc_launchpadtest",
+	"description": null,
+	"fallbackLocale": "EN",
+	"application": "sc_launchpadtest",
+	"ver": "26.12.14.1350",
+	"package": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"active": true,
+	"deleted": false,
+	"baseModelId": null,
+	"enhancedBy": [],
+	"baseModel": null,
+	"apps": []
+}

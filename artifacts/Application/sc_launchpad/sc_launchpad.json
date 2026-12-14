@@ -1,0 +1,1019 @@
+{
+	"id": "6faded30-1be8-f111-91f2-000d3ab01fa5",
+	"createdAt": "2026-11-24T15:24:51.780Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"objects": [
+		{
+			"fieldNo": "fe942ed1-6e09-41d4-c22b-130c05fcd37e",
+			"fieldName": "App",
+			"fieldParent": 0,
+			"fieldType": "sap.m.App",
+			"script": "",
+			"request": [],
+			"response": [],
+			"attributes": [],
+			"data": [
+				{
+					"fieldNo": "c0d0fe63-d0ab-4ad3-c797-488cf4773e41",
+					"fieldName": "pageHome",
+					"fieldParent": "fe942ed1-6e09-41d4-c22b-130c05fcd37e",
+					"fieldType": "sap.m.Page",
+					"script": "",
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "showHeader",
+							"grouping": "Properties",
+							"value": "false",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "styleClass",
+							"grouping": "Properties",
+							"value": "coats-page",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "enableScrolling",
+							"grouping": "Properties",
+							"value": "false",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "backgroundDesign",
+							"grouping": "Properties",
+							"value": "List",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "19b97dc3-f303-48f7-f01b-233d5a629ded",
+							"fieldName": "vboxRoot",
+							"fieldParent": "c0d0fe63-d0ab-4ad3-c797-488cf4773e41",
+							"fieldType": "sap.m.VBox",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "coats-root",
+									"script": "",
+									"translation": []
+								},
+								{
+									"attribute": "width",
+									"grouping": "Properties",
+									"value": "100%",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "0c8d8618-f4b6-43a8-bafd-c1638b54c59c",
+									"fieldName": "welcomeStrip",
+									"fieldParent": "19b97dc3-f303-48f7-f01b-233d5a629ded",
+									"fieldType": "sap.m.VBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "coats-welcome",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "width",
+											"grouping": "Properties",
+											"value": "100%",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "justifyContent",
+											"grouping": "Properties",
+											"value": "Center",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "ee531e9d-a371-4172-aa4e-11794f7ea80c",
+											"fieldName": "htmlThreads",
+											"fieldParent": "0c8d8618-f4b6-43a8-bafd-c1638b54c59c",
+											"fieldType": "sap.ui.core.HTML",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "content",
+													"grouping": "Properties",
+													"value": "<div class='coats-threads'><svg viewBox='0 0 1200 200' preserveAspectRatio='none' aria-hidden='true' xmlns='http://www.w3.org/2000/svg'><path d='M520 210 C 700 120, 880 150, 1210 30' fill='none' stroke='#04B2E2' stroke-width='3' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/><path d='M560 210 C 730 112, 900 156, 1210 52' fill='none' stroke='#94D4F0' stroke-width='4' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/><path d='M600 210 C 760 104, 920 162, 1210 74' fill='none' stroke='#FFFFFF' stroke-width='5' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/><path d='M640 210 C 790 96, 940 168, 1210 96' fill='none' stroke='#5EC5E9' stroke-width='3' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/><path d='M680 210 C 820 88, 960 174, 1210 118' fill='none' stroke='#BDE3F6' stroke-width='4' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/><path d='M720 210 C 850 80, 980 180, 1210 140' fill='none' stroke='#04B2E2' stroke-width='5' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/><path d='M760 210 C 880 72, 1000 186, 1210 162' fill='none' stroke='#E0F2FB' stroke-width='3' stroke-linecap='round' opacity='.7' vector-effect='non-scaling-stroke'/></svg></div>",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "e626958b-d490-41ba-a1f6-83e6c099540e",
+											"fieldName": "vboxWelcomeText",
+											"fieldParent": "0c8d8618-f4b6-43a8-bafd-c1638b54c59c",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-welcome-text",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "88c9fc1b-ff2b-4b74-a036-d965941be5a2",
+													"fieldName": "txtWelcomeMeta",
+													"fieldParent": "e626958b-d490-41ba-a1f6-83e6c099540e",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Welcome>/meta}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-welcome-meta",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "cbb95de7-4ad3-4cda-fb71-93a6276ed74f",
+													"fieldName": "txtWelcomeTitle",
+													"fieldParent": "e626958b-d490-41ba-a1f6-83e6c099540e",
+													"fieldType": "sap.m.Title",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Welcome>/greeting}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-welcome-title",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								},
+								{
+									"fieldNo": "252017a5-fa19-4778-dab9-cbdbb0736d63",
+									"fieldName": "msgAnnounce",
+									"fieldParent": "19b97dc3-f303-48f7-f01b-233d5a629ded",
+									"fieldType": "sap.m.MessageStrip",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "type",
+											"grouping": "Properties",
+											"value": "Information",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "showIcon",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Announcements (5) · 📌 Holiday closure, Coats Rejo: 24–26 December. Orders placed then are confirmed on 29 December.",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "coats-annstrip coats-annstrip-full",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "54e65868-8779-4962-9391-ccb652c6a037",
+											"fieldName": "aggLinkFull",
+											"fieldParent": "252017a5-fa19-4778-dab9-cbdbb0736d63",
+											"fieldType": "neptune.Aggregation",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "aggregation",
+													"grouping": "Aggregation",
+													"value": "link",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "84d6c2f1-1d4a-4fd6-ba03-1be4a0a2e3fb",
+													"fieldName": "lnkSeeAll",
+													"fieldParent": "54e65868-8779-4962-9391-ccb652c6a037",
+													"fieldType": "sap.m.Link",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "See all",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-annstrip-link",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "press",
+															"grouping": "Events",
+															"value": "coatsOpenPanel()",
+															"script": "coatsOpenPanel()",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								},
+								{
+									"fieldNo": "54653b1b-756c-4d19-fa03-37311fe089ce",
+									"fieldName": "msgAnnouncePhone",
+									"fieldParent": "19b97dc3-f303-48f7-f01b-233d5a629ded",
+									"fieldType": "sap.m.MessageStrip",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "type",
+											"grouping": "Properties",
+											"value": "Information",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "showIcon",
+											"grouping": "Properties",
+											"value": "true",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "text",
+											"grouping": "Properties",
+											"value": "Announcements (5)",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "coats-annstrip coats-annstrip-phone",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "5b0f5bed-0f4d-4931-c203-e62c73ea754e",
+											"fieldName": "aggLinkPhone",
+											"fieldParent": "54653b1b-756c-4d19-fa03-37311fe089ce",
+											"fieldType": "neptune.Aggregation",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "aggregation",
+													"grouping": "Aggregation",
+													"value": "link",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "61539601-b7c6-4c77-8e20-b8e9d15beb5b",
+													"fieldName": "lnkSeeAllPhone",
+													"fieldParent": "5b0f5bed-0f4d-4931-c203-e62c73ea754e",
+													"fieldType": "sap.m.Link",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "See all",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-annstrip-link",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "press",
+															"grouping": "Events",
+															"value": "coatsOpenPanel()",
+															"script": "coatsOpenPanel()",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"fieldNo": "e20d13d7-37e0-45b5-d27f-63d5adda53ff",
+			"fieldName": "dlgAnnouncements",
+			"fieldParent": 0,
+			"fieldType": "sap.m.Dialog",
+			"script": "",
+			"request": [],
+			"response": [],
+			"attributes": [
+				{
+					"attribute": "title",
+					"grouping": "Properties",
+					"value": "Announcements",
+					"script": "",
+					"translation": []
+				},
+				{
+					"attribute": "styleClass",
+					"grouping": "Properties",
+					"value": "coats-panel",
+					"script": "",
+					"translation": []
+				},
+				{
+					"attribute": "contentWidth",
+					"grouping": "Properties",
+					"value": "400px",
+					"script": "",
+					"translation": []
+				},
+				{
+					"attribute": "horizontalScrolling",
+					"grouping": "Properties",
+					"value": "false",
+					"script": "",
+					"translation": []
+				},
+				{
+					"attribute": "afterOpen",
+					"grouping": "Events",
+					"value": "coatsAttachBlockLayerClose()",
+					"script": "coatsAttachBlockLayerClose()",
+					"translation": []
+				},
+				{
+					"attribute": "afterClose",
+					"grouping": "Events",
+					"value": "coatsDetachBlockLayerClose()",
+					"script": "coatsDetachBlockLayerClose()",
+					"translation": []
+				}
+			],
+			"data": [
+				{
+					"fieldNo": "a912b3fb-2f30-4b19-9d2b-21d02133919f",
+					"fieldName": "listAnnouncements",
+					"fieldParent": "e20d13d7-37e0-45b5-d27f-63d5adda53ff",
+					"fieldType": "sap.m.List",
+					"script": "",
+					"bindingType": "h",
+					"bindingSource": "DataModel",
+					"bindingParentID": "5d47f647-da66-40a6-8d41-f474b6ede4a2",
+					"modelPath": "Announcements>/ITEMS",
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "showSeparators",
+							"grouping": "Properties",
+							"value": "None",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "styleClass",
+							"grouping": "Properties",
+							"value": "coats-ann-list",
+							"script": "",
+							"translation": []
+						},
+						{
+							"attribute": "width",
+							"grouping": "Properties",
+							"value": "100%",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "da581ed4-c720-4f06-d004-34c20a0b0cb6",
+							"fieldName": "cliAnn",
+							"fieldParent": "a912b3fb-2f30-4b19-9d2b-21d02133919f",
+							"fieldType": "sap.m.CustomListItem",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "coats-ann-item",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "229bd1ee-09c5-4931-ac02-6d11f981e205",
+									"fieldName": "vboxAnnCard",
+									"fieldParent": "da581ed4-c720-4f06-d004-34c20a0b0cb6",
+									"fieldType": "sap.m.VBox",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "styleClass",
+											"grouping": "Properties",
+											"value": "coats-ann-card",
+											"script": "",
+											"translation": []
+										},
+										{
+											"attribute": "width",
+											"grouping": "Properties",
+											"value": "100%",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "b383b2e8-e268-4647-ba94-8603330146f1",
+											"fieldName": "hboxAnnTop",
+											"fieldParent": "229bd1ee-09c5-4931-ac02-6d11f981e205",
+											"fieldType": "sap.m.HBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-ann-top",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "alignItems",
+													"grouping": "Properties",
+													"value": "Center",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "width",
+													"grouping": "Properties",
+													"value": "100%",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": [
+												{
+													"fieldNo": "edd23635-8139-4d41-c4d4-32bbf16bedca",
+													"fieldName": "lblAnnType",
+													"fieldParent": "b383b2e8-e268-4647-ba94-8603330146f1",
+													"fieldType": "sap.tnt.InfoLabel",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Announcements>type}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "displayOnly",
+															"grouping": "Properties",
+															"value": "false",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "colorScheme",
+															"grouping": "Properties",
+															"value": "{Announcements>colorScheme}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-ann-type",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "colorScheme",
+															"grouping": "Formatter",
+															"value": "Anonymous Function",
+															"script": "file://event/sap.tnt.InfoLabel/lblAnnType/colorScheme.script",
+															"language": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "ce57ac24-d963-4b4a-9dd4-297dd8873671",
+													"fieldName": "txtAnnPinned",
+													"fieldParent": "b383b2e8-e268-4647-ba94-8603330146f1",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "📌 Pinned",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-ann-pinned",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "visible",
+															"grouping": "Properties",
+															"value": "{Announcements>pinned}",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												},
+												{
+													"fieldNo": "8fb47e4c-60df-44f0-c170-bf91950c975b",
+													"fieldName": "txtAnnDate",
+													"fieldParent": "b383b2e8-e268-4647-ba94-8603330146f1",
+													"fieldType": "sap.m.Text",
+													"script": "",
+													"request": [],
+													"response": [],
+													"attributes": [
+														{
+															"attribute": "text",
+															"grouping": "Properties",
+															"value": "{Announcements>date}",
+															"script": "",
+															"translation": []
+														},
+														{
+															"attribute": "styleClass",
+															"grouping": "Properties",
+															"value": "coats-ann-date",
+															"script": "",
+															"translation": []
+														}
+													],
+													"data": []
+												}
+											]
+										},
+										{
+											"fieldNo": "c6412a42-51be-4afb-f1c6-eb7bf33e3d3a",
+											"fieldName": "txtAnnTitle",
+											"fieldParent": "229bd1ee-09c5-4931-ac02-6d11f981e205",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "{Announcements>title}",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-ann-title",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "2bb58eb8-d624-43eb-ed02-6c7346f52280",
+											"fieldName": "txtAnnBody",
+											"fieldParent": "229bd1ee-09c5-4931-ac02-6d11f981e205",
+											"fieldType": "sap.m.Text",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "{Announcements>text}",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-ann-body",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										},
+										{
+											"fieldNo": "ce6aa423-0823-4b95-ee01-7ff19b088119",
+											"fieldName": "boxAnnImage",
+											"fieldParent": "229bd1ee-09c5-4931-ac02-6d11f981e205",
+											"fieldType": "sap.m.VBox",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-ann-image",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "width",
+													"grouping": "Properties",
+													"value": "100%",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "visible",
+													"grouping": "Properties",
+													"value": "{Announcements>hasImage}",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"fieldNo": "f47b6d1d-1f43-498c-f4bb-507770522ec4",
+					"fieldName": "aggPanelHeader",
+					"fieldParent": "e20d13d7-37e0-45b5-d27f-63d5adda53ff",
+					"fieldType": "neptune.Aggregation",
+					"script": "",
+					"request": [],
+					"response": [],
+					"attributes": [
+						{
+							"attribute": "aggregation",
+							"grouping": "Aggregation",
+							"value": "customHeader",
+							"script": "",
+							"translation": []
+						}
+					],
+					"data": [
+						{
+							"fieldNo": "1c281f34-fabd-48c1-ccb8-63af12f05436",
+							"fieldName": "barPanelHeader",
+							"fieldParent": "f47b6d1d-1f43-498c-f4bb-507770522ec4",
+							"fieldType": "sap.m.Bar",
+							"script": "",
+							"request": [],
+							"response": [],
+							"attributes": [
+								{
+									"attribute": "styleClass",
+									"grouping": "Properties",
+									"value": "coats-panel-bar",
+									"script": "",
+									"translation": []
+								}
+							],
+							"data": [
+								{
+									"fieldNo": "91bcdd62-8469-444e-ed8d-ed96e9b9f7ed",
+									"fieldName": "barPanelLeft",
+									"fieldParent": "1c281f34-fabd-48c1-ccb8-63af12f05436",
+									"fieldType": "neptune.BarContent",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "position",
+											"grouping": "Parent",
+											"value": "ContentLeft",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "abc895ff-fb98-497b-d03b-2962925dbc05",
+											"fieldName": "titlePanelHeader",
+											"fieldParent": "91bcdd62-8469-444e-ed8d-ed96e9b9f7ed",
+											"fieldType": "sap.m.Title",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "text",
+													"grouping": "Properties",
+													"value": "Announcements",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-panel-title",
+													"script": "",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								},
+								{
+									"fieldNo": "13689b22-ac8d-4391-a33c-2596dc4e08c2",
+									"fieldName": "barPanelRight",
+									"fieldParent": "1c281f34-fabd-48c1-ccb8-63af12f05436",
+									"fieldType": "neptune.BarContent",
+									"script": "",
+									"request": [],
+									"response": [],
+									"attributes": [
+										{
+											"attribute": "position",
+											"grouping": "Parent",
+											"value": "ContentRight",
+											"script": "",
+											"translation": []
+										}
+									],
+									"data": [
+										{
+											"fieldNo": "eff84dca-b0d9-4758-ee2b-1777cdd0c817",
+											"fieldName": "btnPanelCloseHdr",
+											"fieldParent": "13689b22-ac8d-4391-a33c-2596dc4e08c2",
+											"fieldType": "sap.m.Button",
+											"script": "",
+											"request": [],
+											"response": [],
+											"attributes": [
+												{
+													"attribute": "icon",
+													"grouping": "Properties",
+													"value": "sap-icon://decline",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "tooltip",
+													"grouping": "Properties",
+													"value": "Close",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "type",
+													"grouping": "Properties",
+													"value": "Transparent",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "styleClass",
+													"grouping": "Properties",
+													"value": "coats-panel-closebtn",
+													"script": "",
+													"translation": []
+												},
+												{
+													"attribute": "press",
+													"grouping": "Events",
+													"value": "coatsClosePanel()",
+													"script": "coatsClosePanel()",
+													"translation": []
+												}
+											],
+											"data": []
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"fieldNo": 99999,
+			"data": [
+				{
+					"fieldNo": "5d47f647-da66-40a6-8d41-f474b6ede4a2",
+					"fieldName": "Announcements",
+					"fieldParent": 99999,
+					"fieldType": "neptune.model",
+					"script": "",
+					"bindingValue": "Generic Array",
+					"bindingType": "u",
+					"bindingSource": "P9",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				},
+				{
+					"fieldNo": "53b627e9-5d39-4b2a-93f2-86dd773ec191",
+					"fieldName": "GlobalFunctions",
+					"fieldParent": 99999,
+					"fieldType": "neptune.Script",
+					"script": "file://script/neptune.Script/GlobalFunctions.js",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				},
+				{
+					"fieldNo": "27915736-379e-4048-a241-3bf4ac099056",
+					"fieldName": "Welcome",
+					"fieldParent": 99999,
+					"fieldType": "neptune.model.object",
+					"script": "",
+					"bindingValue": "Generic Object",
+					"bindingType": "u",
+					"bindingSource": "P9",
+					"request": [],
+					"response": [],
+					"attributes": [],
+					"data": []
+				}
+			]
+		},
+		{
+			"fieldNo": 99998,
+			"data": []
+		}
+	],
+	"componentInterface": [],
+	"iaSettings": {
+		"denylist": [],
+		"allowlist": []
+	},
+	"ver": "26.11.30.0723",
+	"application": "sc_launchpad",
+	"title": "",
+	"description": "",
+	"enableFileStorage": false,
+	"enableManifest": false,
+	"enableStylesheet": true,
+	"enableObfuscate": false,
+	"onlyRunLaunchpad": false,
+	"disabled": false,
+	"loadLaunchpadCode": null,
+	"loadApplicationCode": null,
+	"appType": "A",
+	"ui5_m": true,
+	"ui5_f": false,
+	"ui5_table": false,
+	"ui5_tnt": true,
+	"ui5_uxap": false,
+	"ui5_integration": false,
+	"ui5_chart": false,
+	"ui5_dxp_ui": false,
+	"ui5_theme": "",
+	"ui5_version": "",
+	"ui5_language": null,
+	"ui5_url": "",
+	"cus_theme": "",
+	"css": "file:///css.css",
+	"compiledCss": "file:///compiledCss.css",
+	"header": "",
+	"manifest": "",
+	"globalScript": null,
+	"deleted": false,
+	"libHighchart": false,
+	"libHighmap": false,
+	"publicAccess": false,
+	"ui5_bootstrap": false,
+	"ui5_ionic": false,
+	"useV2AppHandler": false,
+	"compilerTarget": 3,
+	"tabWidth": null,
+	"printWidth": null,
+	"generateVersionOnActivation": false,
+	"disableIntelligence": false,
+	"activationHistoryCount": 0,
+	"package": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"apis": [],
+	"i18n": []
+}

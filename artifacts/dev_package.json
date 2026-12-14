@@ -1,0 +1,183 @@
+{
+	"id": "88cf58fc-18e8-f111-91f2-000d3ab01fa5",
+	"createdAt": "2026-11-24T15:09:04.573Z",
+	"createdBy": "veronica.fernandez@neptune-software.com",
+	"git": {
+		"remote": "https://github.com/kellyvfc/ShopCoatsScreens.git",
+		"branch": "master"
+	},
+	"name": "ShopCoatsScreens",
+	"description": null,
+	"ver": "26.12.14.1413",
+	"enableCICD": true,
+	"internalReadOnly": false,
+	"oeVersion": null,
+	"excludeTemplateFiles": false,
+	"roles": [],
+	"apps": [
+		{
+			"id": "a93b6f61-c5f7-f111-b19d-6045bddfd01e",
+			"application": "sc_launchpadtest",
+			"title": "SC2.0 launchpad test",
+			"description": "Feasibility test of the SC2.0 design launchpad on OpenUI5 1.148.3"
+		},
+		{
+			"id": "a4bce72d-4248-4920-a7dc-1a4b564e7fd3",
+			"application": "sc_qc_orders",
+			"title": "SC2.0 test · Order check 1 All orders",
+			"description": "UI5 feasibility test - Order check 1 All orders"
+		},
+		{
+			"id": "6faded30-1be8-f111-91f2-000d3ab01fa5",
+			"application": "sc_launchpad",
+			"title": "",
+			"description": ""
+		},
+		{
+			"id": "49035509-b17c-4a47-ba7b-9051a2234fe7",
+			"application": "sc_qc_orderview",
+			"title": "SC2.0 test · Order view",
+			"description": "UI5 feasibility test - Order view with Original file pane, Line detail (FlexibleColumnLayout) and Excel grid"
+		}
+	],
+	"api": [],
+	"odataSource": [],
+	"odataMock": [],
+	"dictionary": [],
+	"jsclass": [],
+	"jsscript_group": [],
+	"theme": [
+		{
+			"id": "1feadcc3-1ee8-f111-91f2-000d3ab01fa5",
+			"name": "sc_shopCoatsPortal",
+			"description": null
+		}
+	],
+	"theme_generator": [],
+	"pdf": [],
+	"rulesengine": [],
+	"reports": [],
+	"api_authentication": [],
+	"api_group": [],
+	"tile": [
+		{
+			"id": "bac3fea7-c4ef-f111-91f3-7ced8d4297e2",
+			"description": null,
+			"name": "sc_AdminView"
+		},
+		{
+			"id": "5f382b28-8bec-f111-91f0-7ced8d4a2853",
+			"description": null,
+			"name": "sc_Mockup"
+		},
+		{
+			"id": "399434a5-1be8-f111-91f2-000d3ab01fa5",
+			"description": null,
+			"name": "sc_ShopCoats"
+		},
+		{
+			"id": "379434a5-1be8-f111-91f2-000d3ab01fa5",
+			"description": null,
+			"name": "sc_TopPanel"
+		}
+	],
+	"tile_layout": [
+		{
+			"id": "f46f929a-25e8-f111-91f2-000d3ab01fa5",
+			"NAME": "sc_coats-app-tile"
+		}
+	],
+	"category": [
+		{
+			"id": "a0fdeaab-1be8-f111-91f2-000d3ab01fa5",
+			"description": "SC2.0 launchpad home: Top Panel (sc_launchpad) + My apps",
+			"name": "SC_Home"
+		},
+		{
+			"id": "3c9434a5-1be8-f111-91f2-000d3ab01fa5",
+			"description": "SC2.0 apps; tiles are visible by role",
+			"name": "SC_MyApps"
+		}
+	],
+	"tilegroup_layout": [],
+	"launchpad": [
+		{
+			"id": "9c0a81df-1be8-f111-91f2-000d3ab01fa5",
+			"name": "ShopCoatsPortal",
+			"description": null
+		}
+	],
+	"launchpad_layout": [
+		{
+			"id": "65545f1a-21e8-f111-91f2-000d3ab01fa5",
+			"NAME": "sc_ShopCoatsLight",
+			"DESCR": null
+		}
+	],
+	"certificates": [],
+	"role": [
+		{
+			"id": "654d5607-8eec-f111-91f0-7ced8d4a2853",
+			"name": "sc_ShopCoatsMockView",
+			"description": null
+		}
+	],
+	"systems": [],
+	"doc": [],
+	"wf_notifications": [],
+	"department": [],
+	"script_scheduler": [],
+	"wf_definition": [],
+	"connector": [],
+	"i18n": [
+		{
+			"id": "ab3b6f61-c5f7-f111-b19d-6045bddfd01e",
+			"name": "sc_launchpadtest",
+			"description": null
+		},
+		{
+			"id": "9efe45cc-1ae8-f111-91f2-000d3ab01fa5",
+			"name": "sc_customer",
+			"description": null
+		},
+		{
+			"id": "8f8b82c3-c7f7-f111-b19d-6045bddfd01e",
+			"name": "sc_qc_orders",
+			"description": null
+		},
+		{
+			"id": "71aded30-1be8-f111-91f2-000d3ab01fa5",
+			"name": "sc_launchpad",
+			"description": null
+		},
+		{
+			"id": "1a2499fb-c7f7-f111-b19d-6045bddfd01e",
+			"name": "sc_qc_orderview",
+			"description": null
+		}
+	],
+	"events": [],
+	"code_snippets": [],
+	"wf_determination": [],
+	"wf_taskaction": [],
+	"theme_ui5": [],
+	"webapp": [
+		{
+			"id": "6a0c4d5e-6b84-4d5b-b004-7c12ff560b2a",
+			"name": "ShopCoatsMockup",
+			"description": "SC2.0 Phase 0 mockup"
+		}
+	],
+	"ui5_control": [],
+	"ai_agent": [],
+	"ai_model": [],
+	"ai_prompt": [],
+	"ai_tool": [],
+	"ai_guardrail": [],
+	"sap_data_source": [],
+	"path_rewrite": [],
+	"font": [],
+	"vault": [],
+	"workflow": [],
+	"workflow_logs": []
+}
